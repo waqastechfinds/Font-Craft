@@ -217,14 +217,6 @@
         .read-more:hover { text-decoration: underline; }
 
         /* Tool cards, tables and links */
-        .tool-grid { display: grid; gap: 12px; grid-template-columns: 1fr; margin-bottom: 14px; }
-        @media (min-width: 640px) { .tool-grid { grid-template-columns: 1fr 1fr; } }
-        .tool-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px 16px; }
-        .tool-name { font-weight: 700; font-size: 1rem; margin-bottom: 6px; }
-        .tool-name a { color: #ffffff; text-decoration: none; }
-        .tool-name a:hover { color: var(--accent-blue); text-decoration: underline; }
-        article .tool-card p { font-size: 0.88rem; line-height: 1.55; margin-bottom: 6px; }
-        article .tool-card p:last-child { margin-bottom: 0; }
         article a.open-link { display: inline-block; font-weight: 700; text-decoration: none; margin-top: 2px; }
         article a.open-link:hover { text-decoration: underline; }
         .table-wrap { overflow-x: auto; margin-bottom: 14px; border: 1px solid var(--border-color); border-radius: 10px; }
@@ -292,11 +284,10 @@
         <details class="sidebar-group" open>
             <summary>📌 On this page</summary>
             <a href="#what-is">What is Font Craft?</a>
-            <a href="#tools">All tools at a glance</a>
+            <a href="#tools">Which tool to use</a>
             <a href="#steps">Change your font in 5 steps</a>
             <a href="#tool-guides">Each tool explained</a>
             <a href="#platforms">Where to paste your text</a>
-            <a href="#which-tool">Which tool to use</a>
             <a href="#which-style">Which style to use</a>
             <a href="#problems">Problems and fixes</a>
             <a href="#examples">Bio layout ideas</a>
@@ -343,11 +334,10 @@
                 <div class="toc-title">On this page</div>
                 <ol>
                     <li><a href="#what-is">What is Font Craft?</a></li>
-                    <li><a href="#tools">All Font Craft tools at a glance</a></li>
+                    <li><a href="#tools">Which tool should you use?</a></li>
                     <li><a href="#steps">How to change your font in 5 steps</a></li>
                     <li><a href="#tool-guides">Each tool explained: what it does and how to use it</a></li>
                     <li><a href="#platforms">Instagram, TikTok, WhatsApp and Discord</a></li>
-                    <li><a href="#which-tool">Which tool should you use?</a></li>
                     <li><a href="#which-style">Which style to use where</a></li>
                     <li><a href="#problems">Common problems and fixes</a></li>
                     <li><a href="#examples">Bio layout ideas</a></li>
@@ -360,45 +350,22 @@
             <p>Font Craft is a free online typography tool that instantly converts normal text into 15 aesthetic Unicode font styles. Whether you want a gothic look, a bubble-style name, a bold italic bio, or a fully decorated profile title, Font Craft generates it live as you type — no downloads, no signup, and no cost.</p>
             <p>Besides the main tool, Font Craft has five focused tools for Instagram bios, WhatsApp, Discord, decorated titles and Unicode text. The blog adds ready-made Instagram bios and Free Fire and PUBG name lists. The sections below show what each one does and when to use it.</p>
 
-            <h2 id="tools">All Font Craft Tools at a Glance</h2>
-            <p>Every tool is free, needs no signup and works in your browser.</p>
-            <div class="tool-grid">
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../#tool">Font Craft Font Changer</a></div>
-                    <p>The main tool. Turns your text into 15 Unicode styles, frames titles and writes caption templates.</p>
-                    <p><strong>Best for:</strong> trying many styles fast.</p>
-                    <a class="open-link" href="../#tool">Open the main tool →</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../instagram-bio-fonts.html">Instagram Bio Fonts</a></div>
-                    <p>Builds a bio from a name and up to four lines, each in its own style, with a live counter for the 150-character limit.</p>
-                    <p><strong>Best for:</strong> planning a full Instagram bio.</p>
-                    <a class="open-link" href="../instagram-bio-fonts.html">Open Instagram Bio Fonts →</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../whatsapp-font-changer.html">WhatsApp Font Changer</a></div>
-                    <p>Formats messages with WhatsApp bold, italic and more, and styles your profile name and About text.</p>
-                    <p><strong>Best for:</strong> chats, name and About.</p>
-                    <a class="open-link" href="../whatsapp-font-changer.html">Open WhatsApp Font Changer →</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../discord-font-changer.html">Discord Font Changer</a></div>
-                    <p>Styles display names and nicknames with a Discord-style preview, and checks username rules.</p>
-                    <p><strong>Best for:</strong> Discord names and servers.</p>
-                    <a class="open-link" href="../discord-font-changer.html">Open Discord Font Changer →</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../aesthetic-title-generator.html">Aesthetic Title Generator</a></div>
-                    <p>Wraps a name in about 30 frames of symbols and shows if it fits Instagram, Discord and WhatsApp limits.</p>
-                    <p><strong>Best for:</strong> decorated names and titles.</p>
-                    <a class="open-link" href="../aesthetic-title-generator.html">Open Aesthetic Title Generator →</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-name"><a href="../unicode-font-changer.html">Unicode Font Changer</a></div>
-                    <p>Converts text, inspects every character and turns fancy text back into plain text.</p>
-                    <p><strong>Best for:</strong> checking length and undoing styles.</p>
-                    <a class="open-link" href="../unicode-font-changer.html">Open Unicode Font Changer →</a>
-                </div>
+            <h2 id="tools">Which Font Craft Tool Should You Use?</h2>
+            <div class="table-wrap" role="region" aria-label="Which Font Craft tool to use" tabindex="0">
+                <table>
+                    <caption class="sr-only">Which Font Craft tool fits each job</caption>
+                    <thead>
+                        <tr><th scope="col">I want to…</th><th scope="col">Use</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Try many font styles on any text</td><td><a href="../#tool">Font Craft Font Changer</a></td></tr>
+                        <tr><td>Plan a full Instagram bio, line by line</td><td><a href="../instagram-bio-fonts.html">Instagram Bio Fonts</a></td></tr>
+                        <tr><td>Format a WhatsApp message or style my name and About</td><td><a href="../whatsapp-font-changer.html">WhatsApp Font Changer</a></td></tr>
+                        <tr><td>Style a Discord name or check username rules</td><td><a href="../discord-font-changer.html">Discord Font Changer</a></td></tr>
+                        <tr><td>Make a decorated name with frames and symbols</td><td><a href="../aesthetic-title-generator.html">Aesthetic Title Generator</a></td></tr>
+                        <tr><td>Check styled text length or turn it back into plain text</td><td><a href="../unicode-font-changer.html">Unicode Font Changer</a></td></tr>
+                    </tbody>
+                </table>
             </div>
 
             <h2 id="steps">How to Change Your Font in 5 Steps</h2>
@@ -481,36 +448,16 @@
             <h2 id="platforms">Changing Fonts on Instagram, TikTok, WhatsApp and Discord</h2>
 
             <h3>Instagram</h3>
-            <p>Open Edit Profile and paste your styled text into the Name field or the Bio. Captions and comments accept styled text too. Your username is the exception: it only allows letters, numbers, periods and underscores. The bio limit is 150 characters, and some apps count styled letters as more than one character, so leave a few spare. Keep your plain username easy to recognize, because search matches plain letters and may not find a fancy Name. Plan your whole bio line by line with the <a href="../instagram-bio-fonts.html">Instagram Bio Fonts builder</a>.</p>
+            <p>Open Edit Profile and paste your styled text into the Name field or the Bio. Captions and comments accept styled text too. Your username is the exception: it only allows letters, numbers, periods and underscores. The bio limit is 150 characters, and some apps count styled letters as more than one character, so leave a few spare. Keep your plain username easy to recognize, because search matches plain letters and may not find a fancy Name.</p>
 
             <h3>TikTok</h3>
-            <p>Go to Edit Profile and paste the styled text into your Name or Bio. Captions work as well. Your @username only accepts letters, numbers, underscores and periods. Names and bios are short, so Bold or Sans Bold usually reads best. For a decorated name, try the <a href="../aesthetic-title-generator.html">Aesthetic Title Generator</a>.</p>
+            <p>Go to Edit Profile and paste the styled text into your Name or Bio. Captions work as well. Your @username only accepts letters, numbers, underscores and periods. Names and bios are short, so Bold or Sans Bold usually reads best.</p>
 
             <h3>WhatsApp</h3>
-            <p>Paste styled text into your profile name, your About line and your status. WhatsApp also has its own formatting for messages: put asterisks around a word for bold, underscores for italic, tildes for strikethrough and three backticks for monospace. Use Font Craft where that built-in formatting does not apply, such as names and About text. The <a href="../whatsapp-font-changer.html">WhatsApp Font Changer</a> adds the formatting for you and shows a live preview.</p>
+            <p>Paste styled text into your profile name, your About line and your status. WhatsApp also has its own formatting for messages: put asterisks around a word for bold, underscores for italic, tildes for strikethrough and three backticks for monospace. Use Font Craft where that built-in formatting does not apply, such as names and About text.</p>
 
             <h3>Discord</h3>
-            <p>Paste styled text into your display name, server nickname, About Me and custom status. The unique username only allows lowercase letters, numbers, underscores and periods, so it cannot use a fancy font. Discord also lowercases and hyphenates text channel names, so styled letters may not survive there. The <a href="../discord-font-changer.html">Discord Font Changer</a> shows a preview and checks username rules.</p>
-
-            <h2 id="which-tool">Which Tool Should You Use?</h2>
-            <div class="table-wrap" role="region" aria-label="Which Font Craft tool to use" tabindex="0">
-                <table>
-                    <caption class="sr-only">Which Font Craft tool fits each job</caption>
-                    <thead>
-                        <tr><th scope="col">I want to…</th><th scope="col">Use</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Try many font styles on any text</td><td><a href="../#tool">Font Craft Font Changer</a></td></tr>
-                        <tr><td>Plan a full Instagram bio, line by line</td><td><a href="../instagram-bio-fonts.html">Instagram Bio Fonts</a></td></tr>
-                        <tr><td>Format a WhatsApp message or style my name and About</td><td><a href="../whatsapp-font-changer.html">WhatsApp Font Changer</a></td></tr>
-                        <tr><td>Style a Discord name or check username rules</td><td><a href="../discord-font-changer.html">Discord Font Changer</a></td></tr>
-                        <tr><td>Make a decorated name with frames and symbols</td><td><a href="../aesthetic-title-generator.html">Aesthetic Title Generator</a></td></tr>
-                        <tr><td>Check styled text length or turn it back into plain text</td><td><a href="../unicode-font-changer.html">Unicode Font Changer</a></td></tr>
-                        <tr><td>Copy a ready-made Instagram bio</td><td><a href="instagram-bio-ideas.html">Instagram Bio Ideas</a></td></tr>
-                        <tr><td>Find a Free Fire or PUBG Mobile name</td><td><a href="free-fire-stylish-names.html">Free Fire names</a> and <a href="pubg-stylish-names.html">PUBG names</a></td></tr>
-                    </tbody>
-                </table>
-            </div>
+            <p>Paste styled text into your display name, server nickname, About Me and custom status. The unique username only allows lowercase letters, numbers, underscores and periods, so it cannot use a fancy font. Discord also lowercases and hyphenates text channel names, so styled letters may not survive there.</p>
 
             <h2 id="which-style">Which Style to Use Where</h2>
             <ul>
@@ -531,8 +478,6 @@
                 <li><strong>People cannot find me in search.</strong> Search matches plain letters. Keep your username plain and use the fancy style for the name or bio.</li>
                 <li><strong>My numbers did not change.</strong> Some styles have no number symbols, so digits stay plain. Bold, Sans Bold, Double-Struck, Monospace, Bubble and Fullwidth do convert digits.</li>
                 <li><strong>Screen readers read it strangely.</strong> They can read these symbols as odd characters or skip them, so keep important information in plain text.</li>
-                <li><strong>I want my plain text back.</strong> Paste the fancy text into the Decoder in the <a href="../unicode-font-changer.html">Unicode Font Changer</a> and copy the plain version.</li>
-                <li><strong>I do not know how long my styled text is.</strong> The Unicode Font Changer Inspector shows the character, UTF-16 and UTF-8 counts. The <a href="../instagram-bio-fonts.html">Instagram Bio Fonts</a> counter tracks the 150-character bio limit.</li>
             </ul>
 
             <h2 id="examples">Bio Layout Ideas</h2>
@@ -550,8 +495,6 @@
                 <div class="example-label">Discord or gaming nickname</div>
                 <p class="example-text" aria-hidden="true"><span data-style="boldGothic">Night Raven</span><br><span data-style="sansBold">LVL 99</span></p>
             </div>
-
-            <p>Want ready-made bios instead? Browse <a href="instagram-bio-ideas.html">Instagram Bio Ideas to copy and paste</a> and restyle any of them in the tool.</p>
 
             <h2 id="name-lists">Bio Ideas, Free Fire and PUBG Name Lists</h2>
             <p>The blog has three copy-and-paste lists that work together with the tools above.</p>
@@ -587,15 +530,6 @@
 
             <h2 id="free">Is Font Craft Really Free?</h2>
             <p>Yes. Font Craft has unlimited daily conversions with no signup, no watermark, and no hidden paywall. Every conversion happens locally in your browser — nothing you type is uploaded or stored.</p>
-
-            <div class="related">
-                <h2>More guides and name lists</h2>
-                <ul>
-                    <li><a href="instagram-bio-ideas.html">Instagram Bio Ideas to Copy and Paste (With Fancy Fonts)</a></li>
-                    <li><a href="free-fire-stylish-names.html">Free Fire Stylish Names to Copy and Paste</a></li>
-                    <li><a href="pubg-stylish-names.html">PUBG Mobile Stylish Names and Symbols to Copy</a></li>
-                </ul>
-            </div>
 
             <div class="author-box">
                 <p>Written by <strong>Waqas Tech Finds</strong>, the maker of Font Craft. Questions or feedback? <a href="../contact.html">Contact us</a>.</p>
