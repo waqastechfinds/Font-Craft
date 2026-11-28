@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#030712">
-<title>Aesthetic Title Generator – Frames &amp; Symbols | Font Craft</title>
-<meta name="description" content="Aesthetic title generator with 30 frames, 15 font styles and a symbol pad. Build names and bios for Instagram, Discord and WhatsApp. Free, no signup.">
+<title>Aesthetic Title Generator Frames &amp; Symbols | Font Craft</title>
+<meta name="description" content="Aesthetic title generator with 30 frames, 15 fonts and a symbol pad for Instagram, Discord and WhatsApp names. Free, no signup.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Waqas Tech Finds">
 <link rel="canonical" href="https://fontcraft.me/aesthetic-title-generator.html">
@@ -18,8 +18,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Aesthetic Title Generator – Frames &amp; Symbols">
-<meta property="og:description" content="Aesthetic title generator with 30 frames, 15 font styles and a symbol pad. Build names and bios for Instagram, Discord and WhatsApp. Free, no signup.">
+<meta property="og:title" content="Aesthetic Title Generator Frames &amp; Symbols">
+<meta property="og:description" content="Aesthetic title generator with 30 frames, 15 fonts and a symbol pad for Instagram, Discord and WhatsApp names. Free, no signup.">
 <meta property="og:url" content="https://fontcraft.me/aesthetic-title-generator.html">
 <meta property="og:site_name" content="Font Craft">
 <meta property="og:image" content="https://fontcraft.me/preview.png">
@@ -28,8 +28,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Aesthetic Title Generator – Frames &amp; Symbols">
-<meta name="twitter:description" content="Aesthetic title generator with 30 frames, 15 font styles and a symbol pad. Build names and bios for Instagram, Discord and WhatsApp. Free, no signup.">
+<meta name="twitter:title" content="Aesthetic Title Generator Frames &amp; Symbols">
+<meta name="twitter:description" content="Aesthetic title generator with 30 frames, 15 fonts and a symbol pad for Instagram, Discord and WhatsApp names. Free, no signup.">
 <meta name="twitter:image" content="https://fontcraft.me/preview.png">
 <meta name="twitter:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 
@@ -39,7 +39,7 @@
   "@type": "WebApplication",
   "name": "Aesthetic Title Generator by Font Craft",
   "url": "https://fontcraft.me/aesthetic-title-generator.html",
-  "description": "A free tool that builds aesthetic names and titles from 15 Unicode font styles, 30 symbol frames and a symbol pad, and checks the length against common name limits.",
+  "description": "A free tool that builds aesthetic names and titles from 15 Unicode font styles, 30 symbol frames and a symbol pad, previews them for Instagram, Discord and WhatsApp, and checks the length against common name limits.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
   "browserRequirements": "Requires HTML5 and JavaScript",
@@ -140,6 +140,7 @@ body{background:var(--bg-primary);color:var(--text-main);min-height:100vh;displa
 .hero h1{font-size:2.3rem;font-weight:800;line-height:1.15;background:linear-gradient(135deg,var(--accent-blue),var(--accent-purple));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
 .hero .subtitle{color:var(--text-muted);font-size:1rem;line-height:1.6;max-width:640px;margin:0 auto}
 .byline{font-size:.82rem;color:var(--text-muted);margin-top:12px}
+.byline a{color:var(--text-muted)}
 @media (max-width:600px){.hero{padding-top:14px}.hero h1{font-size:1.75rem}.crumbs{padding-top:70px}}
 .answer-box{background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.3);border-left:4px solid var(--accent-purple);border-radius:10px;padding:16px 18px;margin:20px 0;color:var(--text-muted);font-size:.95rem;line-height:1.7}
 .answer-box strong{color:#fff}
@@ -240,6 +241,13 @@ code,.code{background:#1f2937;border:1px solid var(--border-color);padding:1px 6
 .status{font-size:.92rem;margin-top:10px;line-height:1.6;color:var(--text-muted)}
 .status.ok{color:var(--ok)}.status.bad{color:var(--bad)}
 .legend{font-size:.8rem;color:var(--text-muted);margin:8px 0 0}
+/* frame preview */
+.row.sel-row>div{flex:1 1 150px}
+.at-pv{margin:12px 0 6px}
+.wa-prof{display:flex;gap:12px;align-items:center}
+.wa-av{width:52px;height:52px;border-radius:50%;background:#25d366;flex-shrink:0}
+.wa-pname{color:#e9edef;font-weight:600;overflow-wrap:anywhere}
+.wa-about{color:#8696a0;font-size:.85rem;margin-top:2px}
 /* sidebar + footer (same as the rest of the site) */
 .sidebar-toggle{position:fixed;top:15px;left:15px;z-index:1001;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-main);width:44px;height:44px;border-radius:8px;cursor:pointer;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
 .sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:999;display:none}
@@ -280,28 +288,33 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 <div class="sidebar-overlay" id="sideOverlay" onclick="toggleSidebar(true)"></div>
 <nav class="sidebar" id="sideNav" aria-label="Site navigation">
     <span class="sidebar-heading">Navigate</span>
-    <a href="./#tool">✨ Font Changer Tool</a>
+    <a href="blog.html">📖 Read the Guide</a>
     <details class="sidebar-group" open>
-        <summary>🧰 More tools</summary>
+        <summary>📌 On this page</summary>
+        <a href="#tool">Title Studio</a>
+        <a href="#vibes">Pick a frame by vibe</a>
+        <a href="#limits">Where titles work</a>
+        <a href="#faq">FAQs</a>
+    </details>
+    <details class="sidebar-group">
+        <summary>🧰 Font Craft tools</summary>
+        <a href="./#tool">Main Font Changer</a>
+        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
+        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
         <a href="discord-font-changer.html">Discord Font Changer</a>
         <a href="aesthetic-title-generator.html" aria-current="page">Aesthetic Title Generator</a>
         <a href="unicode-font-changer.html">Unicode Font Changer</a>
-        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
-        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
     </details>
-    <a href="./#about">📖 About This Tool</a>
-    <a href="./#how-to-use">🧭 How To Use</a>
-    <a href="./#styles">🔤 Font Styles</a>
-    <a href="./#platforms">📲 Instagram, TikTok &amp; More</a>
-    <a href="./#faq">❓ FAQs</a>
-    <a href="blog.html">📰 Blog: How to Use Guide</a>
+    <details class="sidebar-group">
+        <summary>📝 Bio ideas &amp; names</summary>
+        <a href="blog/instagram-bio-ideas.html">Instagram Bio Ideas</a>
+        <a href="blog/free-fire-stylish-names.html">Free Fire Stylish Names</a>
+        <a href="blog/pubg-stylish-names.html">PUBG Stylish Names</a>
+    </details>
     <span class="sidebar-heading" style="margin-top:20px;">Legal</span>
     <a href="privacy.html">🔒 Privacy Policy</a>
     <a href="terms.html">📄 Terms of Service</a>
     <a href="dmca.html">⚖️ DMCA</a>
-    <span class="sidebar-heading" style="margin-top:20px;">More From Us</span>
-    <a href="https://waqastechfinds.github.io/" target="_blank" rel="noopener">📅 The Clarity Planner</a>
-    <a href="https://waqastechfinds.blogspot.com/" target="_blank" rel="noopener">📱 Tech Finds Blog</a>
 </nav>
 
 <main class="wrap">
@@ -310,7 +323,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
     <header class="hero">
         <h1>Aesthetic Title Generator</h1>
         <p class="subtitle">Add a font, a frame and a few symbols to your name or title, then copy it with its length checked against common limits.</p>
-        <p class="byline">By <strong>Waqas Tech Finds</strong> · Updated <time datetime="2026-11-10">November 10, 2026</time></p>
+        <p class="byline">By <a href="about.html"><strong>Waqas Tech Finds</strong></a> · Updated <time datetime="2026-11-28">November 28, 2026</time></p>
     </header>
 
     <div class="answer-box"><strong>Quick answer:</strong> An aesthetic title is your name or heading dressed up with three things: a <strong>font style</strong>, a <strong>frame</strong> of symbols around it, and sometimes a few extra symbols. Type your text, pick a font, tap Copy on a frame you like and paste it into your bio, name or title. Everything is plain Unicode text, so it works anywhere you can type.</div>
@@ -339,6 +352,19 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 
         <span class="lbl">Frames</span>
         <div class="chips" id="atCats" role="group" aria-label="Frame categories"></div>
+        <div class="row sel-row">
+            <div>
+                <label for="atApp">Preview in</label>
+                <select id="atApp">
+                    <option value="ig">Instagram Name field</option>
+                    <option value="dc">Discord display name</option>
+                    <option value="wa">WhatsApp profile name</option>
+                </select>
+            </div>
+        </div>
+        <div class="at-pv" id="atPv" role="group" aria-label="Approximate preview of the selected frame"></div>
+        <div class="badges" aria-live="polite"><span class="badge" id="atPvFit"></span></div>
+        <p class="note" style="margin-top:0">Tap Preview on any frame to see it here. Previews are approximate.</p>
         <div class="out-list" id="atList"></div>
         <p class="legend">Length colors: green fits all three limits (up to 25 characters), amber fits Instagram and Discord (26 to 30), red is longer than 30 (Discord still allows up to 32). Instagram Name field: 30. Discord display name: 32. WhatsApp profile name: 25. Limits can change, so the app has the final say.</p>
     </section>
@@ -367,6 +393,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <div class="example"><span class="out-label">Gamer and bold</span><span class="sample" data-vibe="gamer">Luna</span></div>
             <div class="example"><span class="out-label">Business and neat</span><span class="sample" data-vibe="business">Luna</span></div>
         </div>
+        <p>The frame buttons in the studio use these same five vibes. Tap one to see only those frames.</p>
 
         <h2 id="symbols">Symbols That Display Well</h2>
         <p>Not every symbol shows up on every phone. The safest ones are simple shapes that have been in Unicode for a long time, such as stars, hearts, moons, brackets and line characters. Emoji are different: they are drawn by each phone maker, so they look different on iPhone and Android, and very new emoji may not show on older devices.</p>
@@ -386,7 +413,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
                 <tr><td><strong>Usernames</strong></td><td>Varies</td><td>Instagram, TikTok and Discord usernames only allow plain characters.</td></tr>
             </tbody>
         </table></div>
-        <p>Titles also work for anything you control as free text: a bio heading, a channel or server name, a playlist or board title, or a caption opener.</p>
+        <p>Titles also work for anything you control as free text: a bio heading (plan the whole bio with <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>), a channel or server name (try the <a href="discord-font-changer.html#channels">Discord channel and role name styler</a>), a playlist or board title, or a caption opener.</p>
 
         <h2 id="access">A Note on Readability and Accessibility</h2>
         <p>Symbols are real characters, and a screen reader may announce each one by name, so a title packed with symbols can be tiring to listen to. Keep the name itself easy to read and use symbols as decoration, not as the only way to understand who you are.</p>
@@ -437,7 +464,6 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <summary>More tools</summary>
             <div class="footer-tools-list">
                 <a href="discord-font-changer.html">Discord Font Changer</a>
-                <a href="aesthetic-title-generator.html" aria-current="page">Aesthetic Title Generator</a>
                 <a href="unicode-font-changer.html">Unicode Font Changer</a>
                 <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
                 <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
@@ -467,6 +493,9 @@ function toggleSidebar(forceClose) {
     if (willOpen) { const first = nav.querySelector('a'); if (first) first.focus(); }
     else if (nav.contains(document.activeElement)) { toggleBtn.focus(); }
 }
+document.querySelectorAll('#sideNav a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { toggleSidebar(true); });
+});
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('sideNav').classList.contains('open')) toggleSidebar(true);
 });
@@ -581,17 +610,16 @@ function fillSamples() {
 
 
 const AT_FRAMES = [
-    { c: 'Sparkle', f: '✧ {t} ✧' }, { c: 'Sparkle', f: '⋆｡°✩ {t} ✩°｡⋆' }, { c: 'Sparkle', f: '˚ʚ♡ɞ˚ {t} ˚ʚ♡ɞ˚' },
-    { c: 'Sparkle', f: '₊˚⊹ {t} ⊹˚₊' }, { c: 'Sparkle', f: '✦ {t} ✦' },
-    { c: 'Kawaii', f: '♡ {t} ♡' }, { c: 'Kawaii', f: '⋆˚♡ {t} ♡˚⋆' }, { c: 'Kawaii', f: '❀ {t} ❀' },
-    { c: 'Dark', f: '☾ {t} ☽' }, { c: 'Dark', f: '⛧ {t} ⛧' }, { c: 'Dark', f: '† {t} †' }, { c: 'Dark', f: '☠ {t} ☠' },
-    { c: 'Brackets', f: '『 {t} 』' }, { c: 'Brackets', f: '【 {t} 】' }, { c: 'Brackets', f: '「 {t} 」' },
-    { c: 'Brackets', f: '《 {t} 》' }, { c: 'Brackets', f: '〔 {t} 〕' },
-    { c: 'Lines', f: '── {t} ──' }, { c: 'Lines', f: '━━ {t} ━━' }, { c: 'Lines', f: '═══ {t} ═══' },
-    { c: 'Lines', f: '· · · {t} · · ·' }, { c: 'Lines', f: '—— {t} ——' },
-    { c: 'Minimal', f: '✧ {t}' }, { c: 'Minimal', f: '{t} ✧' }, { c: 'Minimal', f: '[ {t} ]' },
-    { c: 'Minimal', f: '〈 {t} 〉' }, { c: 'Minimal', f: '• {t} •' },
-    { c: 'Gamer', f: '༺ {t} ༻' }, { c: 'Gamer', f: '♛ {t} ♛' }, { c: 'Gamer', f: '⚔ {t} ⚔' }
+    { c: 'Soft', f: '✧ {t} ✧' }, { c: 'Soft', f: '⋆｡°✩ {t} ✩°｡⋆' }, { c: 'Soft', f: '˚ʚ♡ɞ˚ {t} ˚ʚ♡ɞ˚' },
+    { c: 'Soft', f: '₊˚⊹ {t} ⊹˚₊' }, { c: 'Soft', f: '✦ {t} ✦' }, { c: 'Soft', f: '♡ {t} ♡' },
+    { c: 'Soft', f: '⋆˚♡ {t} ♡˚⋆' }, { c: 'Soft', f: '❀ {t} ❀' }, { c: 'Dark', f: '☾ {t} ☽' },
+    { c: 'Dark', f: '⛧ {t} ⛧' }, { c: 'Dark', f: '† {t} †' }, { c: 'Dark', f: '☠ {t} ☠' },
+    { c: 'Minimal', f: '── {t} ──' }, { c: 'Minimal', f: '━━ {t} ━━' }, { c: 'Minimal', f: '═══ {t} ═══' },
+    { c: 'Minimal', f: '· · · {t} · · ·' }, { c: 'Minimal', f: '—— {t} ——' }, { c: 'Minimal', f: '✧ {t}' },
+    { c: 'Minimal', f: '{t} ✧' }, { c: 'Minimal', f: '[ {t} ]' }, { c: 'Minimal', f: '〈 {t} 〉' },
+    { c: 'Minimal', f: '• {t} •' }, { c: 'Gamer', f: '༺ {t} ༻' }, { c: 'Gamer', f: '♛ {t} ♛' },
+    { c: 'Gamer', f: '⚔ {t} ⚔' }, { c: 'Business', f: '『 {t} 』' }, { c: 'Business', f: '【 {t} 】' },
+    { c: 'Business', f: '「 {t} 」' }, { c: 'Business', f: '《 {t} 》' }, { c: 'Business', f: '〔 {t} 〕' }
 ];
 const AT_PAD = [
     '✧ ✦ ✩ ✪ ⋆ ˚ ｡ ･ ﾟ ✿ ❀ ❁ ★ ☆',
@@ -602,6 +630,7 @@ const AT_PAD = [
 ].join(' ').split(' ');
 const AT_STYLES = ['plain'].concat(STYLE_LIST.map(s => s.key));
 let atCat = 'All';
+let atSel = AT_FRAMES[0].f;
 
 function atApplyCase(t) {
     const c = $('atCase').value;
@@ -633,10 +662,69 @@ function atRender() {
         cp.type = 'button';
         cp.setAttribute('aria-label', 'Copy frame: ' + out);
         cp.addEventListener('click', () => copyWithFeedback(out, cp));
-        const act = el('div', 'out-actions'); act.appendChild(cp);
+        const on = fr.f === atSel;
+        const pv = el('button', 'btn-ghost', 'Preview');
+        pv.type = 'button';
+        pv.setAttribute('aria-pressed', on ? 'true' : 'false');
+        pv.setAttribute('aria-label', 'Preview frame: ' + out);
+        pv.addEventListener('click', () => {
+            atSel = fr.f;
+            atRender();
+            const again = Array.prototype.find.call($('atList').querySelectorAll('.btn-ghost'), b => b.getAttribute('aria-pressed') === 'true');
+            if (again) again.focus({ preventScroll: true });
+            $('atPv').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        });
+        if (on) row.className = 'out-item sel';
+        const act = el('div', 'out-actions'); act.appendChild(pv); act.appendChild(cp);
         row.appendChild(main); row.appendChild(act);
         list.appendChild(row);
     });
+    atPreview();
+}
+const AT_APPS = {
+    ig: { name: 'Instagram Name field', limit: 30 },
+    dc: { name: 'Discord display name', limit: 32 },
+    wa: { name: 'WhatsApp profile name', limit: 25 }
+};
+function atPreview() {
+    const app = $('atApp').value;
+    const base = atStyled(atApplyCase(atText()));
+    const out = atSel.replace('{t}', () => base);
+    const box = $('atPv');
+    box.textContent = '';
+    if (app === 'ig') {
+        const wrap = el('div', 'ig-pv');
+        const top = el('div', 'ig-top');
+        top.appendChild(el('span', 'ig-av'));
+        const col = el('div');
+        col.appendChild(el('div', 'ig-name', out));
+        col.appendChild(el('div', 'ig-user', '@your.username'));
+        top.appendChild(col); wrap.appendChild(top); box.appendChild(wrap);
+    } else if (app === 'dc') {
+        const wrap = el('div', 'dc-pv');
+        const row = el('div', 'dc-row');
+        row.appendChild(el('span', 'dc-av'));
+        const col = el('div');
+        const head = el('div', 'dc-head');
+        head.appendChild(el('span', 'dc-name', out));
+        head.appendChild(el('span', 'dc-time', 'Today at 9:41 PM'));
+        col.appendChild(head);
+        col.appendChild(el('div', 'dc-msg', 'gg everyone, lobby is open'));
+        row.appendChild(col); wrap.appendChild(row); box.appendChild(wrap);
+    } else {
+        const wrap = el('div', 'wa-pv');
+        const row = el('div', 'wa-prof');
+        row.appendChild(el('span', 'wa-av'));
+        const col = el('div');
+        col.appendChild(el('div', 'wa-pname', out));
+        col.appendChild(el('div', 'wa-about', 'Hey there! I am using WhatsApp.'));
+        row.appendChild(col); wrap.appendChild(row); box.appendChild(wrap);
+    }
+    box.querySelectorAll('span.ig-av,span.dc-av,span.wa-av').forEach(n => n.setAttribute('aria-hidden', 'true'));
+    const n = cpLen(out), info = AT_APPS[app];
+    const fit = $('atPvFit');
+    if (n <= info.limit) { fit.className = 'badge ok'; fit.textContent = n + ' / ' + info.limit + ' characters: fits the ' + info.name; }
+    else { fit.className = 'badge bad'; fit.textContent = n + ' / ' + info.limit + ' characters: ' + (n - info.limit) + ' too long for the ' + info.name; }
 }
 function atInsert(sym) {
     const inp = $('atText');
@@ -680,6 +768,7 @@ function atInsert(sym) {
     $('atText').addEventListener('input', atRender);
     $('atStyle').addEventListener('change', atRender);
     $('atCase').addEventListener('change', atRender);
+    $('atApp').addEventListener('change', atPreview);
     atRender();
 
     // live examples in "Pick a frame by vibe"
