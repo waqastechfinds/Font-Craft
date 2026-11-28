@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#030712">
-<title>Instagram Bio Fonts – Fancy Bio Builder | Font Craft</title>
+<title>Instagram Bio Fonts Fancy Bio Builder | Font Craft</title>
 <meta name="description" content="Instagram bio fonts with a live bio builder: 150-character counter, name field check, phone preview and templates. Free, no signup.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Waqas Tech Finds">
@@ -18,7 +18,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Instagram Bio Fonts – Fancy Bio Builder">
+<meta property="og:title" content="Instagram Bio Fonts Fancy Bio Builder">
 <meta property="og:description" content="Instagram bio fonts with a live bio builder: 150-character counter, name field check, phone preview and templates. Free, no signup.">
 <meta property="og:url" content="https://fontcraft.me/instagram-bio-fonts.html">
 <meta property="og:site_name" content="Font Craft">
@@ -28,7 +28,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Instagram Bio Fonts – Fancy Bio Builder">
+<meta name="twitter:title" content="Instagram Bio Fonts Fancy Bio Builder">
 <meta name="twitter:description" content="Instagram bio fonts with a live bio builder: 150-character counter, name field check, phone preview and templates. Free, no signup.">
 <meta name="twitter:image" content="https://fontcraft.me/preview.png">
 <meta name="twitter:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
@@ -39,7 +39,7 @@
   "@type": "WebApplication",
   "name": "Instagram Bio Fonts Builder by Font Craft",
   "url": "https://fontcraft.me/instagram-bio-fonts.html",
-  "description": "A free bio builder that styles each line of an Instagram bio with Unicode fonts, counts the 150-character limit, checks the Name field and shows a profile preview.",
+  "description": "A free bio builder that styles each line of an Instagram bio with Unicode fonts, counts the 150-character limit, checks the Name field, adds a quick symbol pad and line centering, and shows a profile preview.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
   "browserRequirements": "Requires HTML5 and JavaScript",
@@ -140,6 +140,7 @@ body{background:var(--bg-primary);color:var(--text-main);min-height:100vh;displa
 .hero h1{font-size:2.3rem;font-weight:800;line-height:1.15;background:linear-gradient(135deg,var(--accent-blue),var(--accent-purple));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
 .hero .subtitle{color:var(--text-muted);font-size:1rem;line-height:1.6;max-width:640px;margin:0 auto}
 .byline{font-size:.82rem;color:var(--text-muted);margin-top:12px}
+.byline a{color:var(--text-muted)}
 @media (max-width:600px){.hero{padding-top:14px}.hero h1{font-size:1.75rem}.crumbs{padding-top:70px}}
 .answer-box{background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.3);border-left:4px solid var(--accent-purple);border-radius:10px;padding:16px 18px;margin:20px 0;color:var(--text-muted);font-size:.95rem;line-height:1.7}
 .answer-box strong{color:#fff}
@@ -240,6 +241,9 @@ code,.code{background:#1f2937;border:1px solid var(--border-color);padding:1px 6
 .status{font-size:.92rem;margin-top:10px;line-height:1.6;color:var(--text-muted)}
 .status.ok{color:var(--ok)}.status.bad{color:var(--bad)}
 .legend{font-size:.8rem;color:var(--text-muted);margin:8px 0 0}
+/* bio builder extras */
+.chk{display:flex;gap:10px;align-items:center;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--text-main);font-weight:600;margin:14px 0 4px}
+.chk input{width:20px;height:20px;flex-shrink:0}
 /* sidebar + footer (same as the rest of the site) */
 .sidebar-toggle{position:fixed;top:15px;left:15px;z-index:1001;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-main);width:44px;height:44px;border-radius:8px;cursor:pointer;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
 .sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:999;display:none}
@@ -280,28 +284,33 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 <div class="sidebar-overlay" id="sideOverlay" onclick="toggleSidebar(true)"></div>
 <nav class="sidebar" id="sideNav" aria-label="Site navigation">
     <span class="sidebar-heading">Navigate</span>
-    <a href="./#tool">✨ Font Changer Tool</a>
+    <a href="blog.html">📖 Read the Guide</a>
     <details class="sidebar-group" open>
-        <summary>🧰 More tools</summary>
+        <summary>📌 On this page</summary>
+        <a href="#tool">Bio Builder</a>
+        <a href="#rules">Bio rules</a>
+        <a href="#formulas">Bio formulas</a>
+        <a href="#faq">FAQs</a>
+    </details>
+    <details class="sidebar-group">
+        <summary>🧰 Font Craft tools</summary>
+        <a href="./#tool">Main Font Changer</a>
+        <a href="instagram-bio-fonts.html" aria-current="page">Instagram Bio Fonts</a>
+        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
         <a href="discord-font-changer.html">Discord Font Changer</a>
         <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
         <a href="unicode-font-changer.html">Unicode Font Changer</a>
-        <a href="instagram-bio-fonts.html" aria-current="page">Instagram Bio Fonts</a>
-        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
     </details>
-    <a href="./#about">📖 About This Tool</a>
-    <a href="./#how-to-use">🧭 How To Use</a>
-    <a href="./#styles">🔤 Font Styles</a>
-    <a href="./#platforms">📲 Instagram, TikTok &amp; More</a>
-    <a href="./#faq">❓ FAQs</a>
-    <a href="blog.html">📰 Blog: How to Use Guide</a>
+    <details class="sidebar-group">
+        <summary>📝 Bio ideas &amp; names</summary>
+        <a href="blog/instagram-bio-ideas.html">Instagram Bio Ideas</a>
+        <a href="blog/free-fire-stylish-names.html">Free Fire Stylish Names</a>
+        <a href="blog/pubg-stylish-names.html">PUBG Stylish Names</a>
+    </details>
     <span class="sidebar-heading" style="margin-top:20px;">Legal</span>
     <a href="privacy.html">🔒 Privacy Policy</a>
     <a href="terms.html">📄 Terms of Service</a>
     <a href="dmca.html">⚖️ DMCA</a>
-    <span class="sidebar-heading" style="margin-top:20px;">More From Us</span>
-    <a href="https://waqastechfinds.github.io/" target="_blank" rel="noopener">📅 The Clarity Planner</a>
-    <a href="https://waqastechfinds.blogspot.com/" target="_blank" rel="noopener">📱 Tech Finds Blog</a>
 </nav>
 
 <main class="wrap">
@@ -310,7 +319,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
     <header class="hero">
         <h1>Instagram Bio Fonts</h1>
         <p class="subtitle">Build a fancy Instagram bio line by line, with a 150-character counter, a phone preview and ready templates.</p>
-        <p class="byline">By <strong>Waqas Tech Finds</strong> · Updated <time datetime="2026-11-10">November 10, 2026</time></p>
+        <p class="byline">By <a href="about.html"><strong>Waqas Tech Finds</strong></a> · Updated <time datetime="2026-11-28">November 28, 2026</time></p>
     </header>
 
     <div class="answer-box"><strong>Quick answer:</strong> An Instagram bio can have up to <strong>150 characters</strong>, and Instagram has no font setting, so you paste styled text instead. Build your bio above, check the counter, press Copy and paste it under Edit Profile. Style your name or tagline, but keep your main keyword in plain text in the Name field, because that field is searchable.</div>
@@ -343,9 +352,16 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <div style="flex:1 1 140px"><label for="igS4">Style</label><select id="igS4" aria-label="Style for bio line 4"><option value="plain" selected>Plain</option><option value="bold">Bold</option><option value="sansBold">Sans Bold</option><option value="italic">Italic</option><option value="boldItalic">Bold Italic</option><option value="script">Script</option><option value="boldScript">Bold Script</option><option value="gothic">Gothic</option><option value="doubleStruck">Double-Struck</option><option value="mono">Monospace</option><option value="smallCaps">Small Caps</option><option value="fullwidth">Fullwidth</option></select></div>
         </div>
 
+        <span class="lbl">Quick insert (adds to the line you last typed in)</span>
+        <div class="sympad" id="igPad"></div>
+
+        <label class="chk" for="igCenter"><input type="checkbox" id="igCenter"> Center the bio lines</label>
+        <p class="hint">Adds invisible blank characters before each line. They count toward the 150 limit, and spacing differs a little between phones, so check your profile.</p>
+
         <div class="badges" aria-live="polite">
             <span class="badge" id="igCount">0 / 150</span>
             <span class="badge" id="igLeft">150 left</span>
+            <span class="badge" id="igPadInfo" hidden></span>
         </div>
         <div class="bar" aria-hidden="true"><div class="bar-fill" id="igBar"></div></div>
 
@@ -368,7 +384,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <thead><tr><th>Field</th><th>Limit</th><th>Fancy fonts?</th></tr></thead>
             <tbody>
                 <tr><td><strong>Bio</strong></td><td>150 characters</td><td>Yes. Spaces, emoji and line breaks all count.</td></tr>
-                <tr><td><strong>Name field</strong></td><td>About 30 characters</td><td>Yes, but it is searchable, so keep a plain keyword.</td></tr>
+                <tr><td><strong>Name field</strong></td><td>About 30 characters</td><td>Yes, but it is searchable, so keep a plain keyword. For frames and symbols, try the <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>.</td></tr>
                 <tr><td><strong>Username</strong></td><td>30 characters</td><td>No. Only letters, numbers, periods and underscores.</td></tr>
             </tbody>
         </table></div>
@@ -401,12 +417,14 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <div class="example"><span class="out-label">Gaming</span><span class="sample" style="white-space:pre-wrap"><span data-style="boldGothic">Night Raven</span>
 <span data-style="sansBold">Streams on weekends</span></span></div>
         </div>
+        <p>Need more inspiration? Copy a ready-made bio from <a href="blog/instagram-bio-ideas.html">50 Instagram Bio Ideas</a> and restyle it here.</p>
 
         <h2 id="tips">Tips for a Readable Bio</h2>
         <ul>
             <li><strong>Pick readable styles.</strong> Bold, Sans Bold and Small Caps stay clear on small phone screens. Script and Gothic are better for a short name than for a whole sentence.</li>
             <li><strong>Leave room.</strong> Some counters treat styled letters as more than one character. If Instagram rejects your bio, remove a few letters.</li>
             <li><strong>Use line breaks on purpose.</strong> They count as characters, so short lines cost more than you think.</li>
+            <li><strong>Center with care.</strong> Centering adds invisible characters that count toward the 150 limit. Turn it on last, then check your profile and adjust.</li>
             <li><strong>Mind accessibility.</strong> Screen readers can read styled letters as odd symbols, so put important details in plain text.</li>
         </ul>
 
@@ -458,7 +476,6 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
                 <a href="discord-font-changer.html">Discord Font Changer</a>
                 <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
                 <a href="unicode-font-changer.html">Unicode Font Changer</a>
-                <a href="instagram-bio-fonts.html" aria-current="page">Instagram Bio Fonts</a>
                 <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
             </div>
         </details>
@@ -486,6 +503,9 @@ function toggleSidebar(forceClose) {
     if (willOpen) { const first = nav.querySelector('a'); if (first) first.focus(); }
     else if (nav.contains(document.activeElement)) { toggleBtn.focus(); }
 }
+document.querySelectorAll('#sideNav a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { toggleSidebar(true); });
+});
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('sideNav').classList.contains('open')) toggleSidebar(true);
 });
@@ -612,13 +632,46 @@ function igFill(t) {
     t.lines.forEach((l, i) => { $('igL' + (i + 1)).value = l[0]; $('igS' + (i + 1)).value = l[1]; });
     igRender();
 }
+const IG_BLANK = '\u2800';
+const IG_BLANK_UNITS = 1.2;
+const IG_SYMS = ['\u2728', '\u2022', '\uD83D\uDCCD', '\uD83D\uDCE9', '\uD83D\uDD17', '\uD83E\uDD0D', '\u2661', '\u2726', '\u2605', '\u2193', '\u2615', '\uD83D\uDCF8', '\uD83C\uDFA8', '\uD83D\uDD25', '\uD83C\uDF19', '\u2694'];
+let igActive = 'igL1';
+function igUnits(str) {
+    let w = 0;
+    Array.from(str).forEach(c => {
+        const cp = c.codePointAt(0);
+        if (c === ' ') w += 0.5;
+        else if (c === 'I' || 'iljtf.,:;!|\''.indexOf(c) !== -1) w += 0.45;
+        else if ('mwMW'.indexOf(c) !== -1) w += 1.45;
+        else if (cp >= 0x1D400 && cp <= 0x1D7FF) w += 1.15;
+        else if (cp >= 0x1F000 || (cp >= 0x2600 && cp <= 0x27BF)) w += 1.8;
+        else if (cp > 0x2000) w += 1.2;
+        else w += 1;
+    });
+    return w;
+}
 function igBio() {
-    const parts = [];
+    let parts = [];
     for (let i = 1; i <= 4; i++) {
         const v = $('igL' + i).value;
         if (v.trim() !== '') parts.push(styleText($('igS' + i).value, v));
     }
+    if ($('igCenter').checked && parts.length > 1) {
+        const widths = parts.map(igUnits);
+        const max = Math.max.apply(null, widths);
+        parts = parts.map((p, i) => IG_BLANK.repeat(Math.round((max - widths[i]) / 2 / IG_BLANK_UNITS)) + p);
+    }
     return parts.join('\n');
+}
+function igInsert(sym) {
+    const inp = $(igActive);
+    const st = inp.selectionStart == null ? inp.value.length : inp.selectionStart;
+    const en = inp.selectionEnd == null ? st : inp.selectionEnd;
+    inp.value = inp.value.slice(0, st) + sym + inp.value.slice(en);
+    const pos = st + sym.length;
+    try { inp.setSelectionRange(pos, pos); } catch (err) {}
+    inp.focus();
+    igRender();
 }
 function igNameOut() { return styleText($('igNameS').value, $('igName').value); }
 
@@ -639,6 +692,10 @@ function igRender() {
     const nc = $('igNameCount');
     nc.textContent = nn + ' / 30';
     nc.className = 'badge ' + (nn > 30 ? 'bad' : (nn > 26 ? 'warn' : 'ok'));
+    const padN = bio.split(IG_BLANK).length - 1;
+    const pi = $('igPadInfo');
+    pi.hidden = padN === 0;
+    pi.textContent = padN + ' invisible characters added';
     $('igPvName').textContent = name.trim() === '' ? 'Your name' : name;
     $('igPvBio').textContent = bio === '' ? 'Your bio appears here' : bio;
 }
@@ -655,12 +712,21 @@ function igRender() {
         b.setAttribute('aria-pressed', 'false');
         wrap.appendChild(b);
     });
-    ['igName', 'igNameS', 'igL1', 'igL2', 'igL3', 'igL4', 'igS1', 'igS2', 'igS3', 'igS4'].forEach(id => {
+    ['igName', 'igNameS', 'igL1', 'igL2', 'igL3', 'igL4', 'igS1', 'igS2', 'igS3', 'igS4', 'igCenter'].forEach(id => {
         $(id).addEventListener('input', igRender);
         $(id).addEventListener('change', igRender);
     });
     $('igCopyBio').addEventListener('click', () => copyWithFeedback(igBio(), $('igCopyBio'), 'Copy bio'));
     $('igCopyName').addEventListener('click', () => copyWithFeedback(igNameOut(), $('igCopyName'), 'Copy name'));
+    ['igName', 'igL1', 'igL2', 'igL3', 'igL4'].forEach(id => $(id).addEventListener('focus', () => { igActive = id; }));
+    const pad = $('igPad');
+    IG_SYMS.forEach(sym => {
+        const b = el('button', null, sym);
+        b.type = 'button';
+        b.setAttribute('aria-label', 'Insert ' + sym);
+        b.addEventListener('click', () => igInsert(sym));
+        pad.appendChild(b);
+    });
     igFill(IG_TPLS[0]);
     wrap.querySelector('button').setAttribute('aria-pressed', 'true');
     fillSamples();
