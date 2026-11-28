@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#030712">
 <title>Unicode Font Changer &amp; Fancy Text Decoder | Font Craft</title>
-<meta name="description" content="Unicode font changer with a code point inspector and a fancy-text-to-plain-text decoder. See how styled text works. Free, runs in your browser.">
+<meta name="description" content="Unicode font changer with a code point inspector and a fancy text to plain text decoder. Free, runs in your browser.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Waqas Tech Finds">
 <link rel="canonical" href="https://fontcraft.me/unicode-font-changer.html">
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Unicode Font Changer &amp; Fancy Text Decoder">
-<meta property="og:description" content="Unicode font changer with a code point inspector and a fancy-text-to-plain-text decoder. See how styled text works. Free, runs in your browser.">
+<meta property="og:description" content="Unicode font changer with a code point inspector and a fancy text to plain text decoder. Free, runs in your browser.">
 <meta property="og:url" content="https://fontcraft.me/unicode-font-changer.html">
 <meta property="og:site_name" content="Font Craft">
 <meta property="og:image" content="https://fontcraft.me/preview.png">
@@ -29,7 +29,7 @@
 <meta property="og:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Unicode Font Changer &amp; Fancy Text Decoder">
-<meta name="twitter:description" content="Unicode font changer with a code point inspector and a fancy-text-to-plain-text decoder. See how styled text works. Free, runs in your browser.">
+<meta name="twitter:description" content="Unicode font changer with a code point inspector and a fancy text to plain text decoder. Free, runs in your browser.">
 <meta name="twitter:image" content="https://fontcraft.me/preview.png">
 <meta name="twitter:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 
@@ -39,7 +39,7 @@
   "@type": "WebApplication",
   "name": "Unicode Font Changer by Font Craft",
   "url": "https://fontcraft.me/unicode-font-changer.html",
-  "description": "A free tool that converts text into 15 Unicode font styles, shows the code points, blocks and byte counts, and decodes styled text back to plain text.",
+  "description": "A free tool that converts text into 15 Unicode font styles, shows the code points, blocks and byte counts of styled or pasted text, and decodes styled or spaced-out text back to plain text.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
   "browserRequirements": "Requires HTML5 and JavaScript",
@@ -140,6 +140,7 @@ body{background:var(--bg-primary);color:var(--text-main);min-height:100vh;displa
 .hero h1{font-size:2.3rem;font-weight:800;line-height:1.15;background:linear-gradient(135deg,var(--accent-blue),var(--accent-purple));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
 .hero .subtitle{color:var(--text-muted);font-size:1rem;line-height:1.6;max-width:640px;margin:0 auto}
 .byline{font-size:.82rem;color:var(--text-muted);margin-top:12px}
+.byline a{color:var(--text-muted)}
 @media (max-width:600px){.hero{padding-top:14px}.hero h1{font-size:1.75rem}.crumbs{padding-top:70px}}
 .answer-box{background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.3);border-left:4px solid var(--accent-purple);border-radius:10px;padding:16px 18px;margin:20px 0;color:var(--text-muted);font-size:.95rem;line-height:1.7}
 .answer-box strong{color:#fff}
@@ -240,6 +241,9 @@ code,.code{background:#1f2937;border:1px solid var(--border-color);padding:1px 6
 .status{font-size:.92rem;margin-top:10px;line-height:1.6;color:var(--text-muted)}
 .status.ok{color:var(--ok)}.status.bad{color:var(--bad)}
 .legend{font-size:.8rem;color:var(--text-muted);margin:8px 0 0}
+/* checkbox option */
+.chk{display:flex;gap:10px;align-items:center;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--text-main);font-weight:600;margin:14px 0 4px}
+.chk input{width:20px;height:20px;flex-shrink:0}
 /* sidebar + footer (same as the rest of the site) */
 .sidebar-toggle{position:fixed;top:15px;left:15px;z-index:1001;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-main);width:44px;height:44px;border-radius:8px;cursor:pointer;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
 .sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:999;display:none}
@@ -280,28 +284,33 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 <div class="sidebar-overlay" id="sideOverlay" onclick="toggleSidebar(true)"></div>
 <nav class="sidebar" id="sideNav" aria-label="Site navigation">
     <span class="sidebar-heading">Navigate</span>
-    <a href="./#tool">✨ Font Changer Tool</a>
+    <a href="blog.html">📖 Read the Guide</a>
     <details class="sidebar-group" open>
-        <summary>🧰 More tools</summary>
+        <summary>📌 On this page</summary>
+        <a href="#tool">Unicode changer</a>
+        <a href="#insp-h">Unicode inspector</a>
+        <a href="#dec-h">Fancy text decoder</a>
+        <a href="#faq">FAQs</a>
+    </details>
+    <details class="sidebar-group">
+        <summary>🧰 Font Craft tools</summary>
+        <a href="./#tool">Main Font Changer</a>
+        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
+        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
         <a href="discord-font-changer.html">Discord Font Changer</a>
         <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
         <a href="unicode-font-changer.html" aria-current="page">Unicode Font Changer</a>
-        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
-        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
     </details>
-    <a href="./#about">📖 About This Tool</a>
-    <a href="./#how-to-use">🧭 How To Use</a>
-    <a href="./#styles">🔤 Font Styles</a>
-    <a href="./#platforms">📲 Instagram, TikTok &amp; More</a>
-    <a href="./#faq">❓ FAQs</a>
-    <a href="blog.html">📰 Blog: How to Use Guide</a>
+    <details class="sidebar-group">
+        <summary>📝 Bio ideas &amp; names</summary>
+        <a href="blog/instagram-bio-ideas.html">Instagram Bio Ideas</a>
+        <a href="blog/free-fire-stylish-names.html">Free Fire Stylish Names</a>
+        <a href="blog/pubg-stylish-names.html">PUBG Stylish Names</a>
+    </details>
     <span class="sidebar-heading" style="margin-top:20px;">Legal</span>
     <a href="privacy.html">🔒 Privacy Policy</a>
     <a href="terms.html">📄 Terms of Service</a>
     <a href="dmca.html">⚖️ DMCA</a>
-    <span class="sidebar-heading" style="margin-top:20px;">More From Us</span>
-    <a href="https://waqastechfinds.github.io/" target="_blank" rel="noopener">📅 The Clarity Planner</a>
-    <a href="https://waqastechfinds.blogspot.com/" target="_blank" rel="noopener">📱 Tech Finds Blog</a>
 </nav>
 
 <main class="wrap">
@@ -310,7 +319,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
     <header class="hero">
         <h1>Unicode Font Changer</h1>
         <p class="subtitle">Style text with 15 Unicode alphabets, inspect the code points behind it, and convert fancy text back to plain letters.</p>
-        <p class="byline">By <strong>Waqas Tech Finds</strong> · Updated <time datetime="2026-11-10">November 10, 2026</time></p>
+        <p class="byline">By <a href="about.html"><strong>Waqas Tech Finds</strong></a> · Updated <time datetime="2026-11-28">November 28, 2026</time></p>
     </header>
 
     <div class="answer-box"><strong>Quick answer:</strong> A Unicode font changer does not install any font. It replaces each normal letter with a look-alike symbol from the Unicode standard, so the result is ordinary text you can copy anywhere. Use the changer to style text, the <strong>inspector</strong> to see the code points and the <strong>decoder</strong> to turn fancy text back into plain letters.</div>
@@ -324,9 +333,13 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 
     <section class="panel" aria-labelledby="insp-h">
         <h2 class="sec-title" id="insp-h">Unicode Inspector</h2>
-        <p class="note" style="margin-top:0">See what is really inside styled text. Pick a style to list the code point and Unicode block of each character.</p>
+        <p class="note" style="margin-top:0">See what is really inside styled text. Pick a style to list the code point and Unicode block of each character, or choose My own text to inspect anything you paste, such as a name, a symbol or an emoji.</p>
         <label for="uInspStyle">Style to inspect</label>
         <select id="uInspStyle"></select>
+        <div id="uInspOwnWrap" hidden>
+            <label for="uInspOwn">Your text</label>
+            <input type="text" id="uInspOwn" maxlength="80" placeholder="Paste a name, symbol or emoji" autocomplete="off" spellcheck="false">
+        </div>
         <div class="badges" aria-live="polite">
             <span class="badge" id="uStatCp">0 characters</span>
             <span class="badge" id="uStat16">0 UTF-16 units</span>
@@ -346,9 +359,11 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
         <textarea id="uDecIn" placeholder="Paste styled text here">𝓕𝓪𝓷𝓬𝔂 𝓣𝓮𝔁𝓽 ＢＯＬＤ 𝐛𝐨𝐥𝐝 Ⓑⓤⓑⓑⓛⓔ</textarea>
         <label for="uDecOut">Plain text</label>
         <textarea id="uDecOut" readonly></textarea>
+        <label class="chk" for="uDecSpaces"><input type="checkbox" id="uDecSpaces"> Remove extra spaces (fix spaced-out text)</label>
+        <p class="hint">Tick this only for spaced-out text. It joins letters that have a single space between them and turns a triple space into a word gap.</p>
         <div class="tool-actions"><button type="button" class="btn-copy" id="uDecCopy">Copy plain text</button></div>
         <p class="status" id="uDecStatus" role="status"></p>
-        <p class="note">Works for the Mathematical, circled, squared and fullwidth styles. Small Caps and Squares have no case, so letters come back lowercase or uppercase. Spaced-out text is not collapsed.</p>
+        <p class="note">Works for the Mathematical, circled, squared and fullwidth styles. Small Caps and Squares have no case, so letters come back lowercase or uppercase. Spaced-out text stays spaced unless you tick the box above.</p>
     </section>
 
     <div class="content">
@@ -367,10 +382,11 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
                 <tr><td><strong>Fullwidth</strong></td><td>Halfwidth and Fullwidth Forms</td><td><code>U+FF00</code> to <code>U+FFEF</code></td></tr>
             </tbody>
         </table></div>
+        <p>The 15th style, <strong>Vaporwave Spacing</strong>, does not use a Unicode block. It only puts a space between the letters, so it is not in the table.</p>
         <p>Some letters in the mathematical sets (for example script B or double-struck N) were already given a place in Letterlike Symbols years earlier, which is why a few letters of those styles come from a different block.</p>
 
         <h2 id="count">Why Styled Text Can Count as "Too Long"</h2>
-        <p>Many apps measure length in different units. A plain <code>A</code> is 1 character, 1 UTF-16 unit and 1 UTF-8 byte. A bold 𝐀 is still 1 character, but it takes 2 UTF-16 units and 4 UTF-8 bytes. An app that counts units or bytes will therefore see a styled name as longer than you do. If an app says your name is too long when it looks short, remove a few letters. The inspector above shows all three counts.</p>
+        <p>Many apps measure length in different units. A plain <code>A</code> is 1 character, 1 UTF-16 unit and 1 UTF-8 byte. A bold 𝐀 is still 1 character, but it takes 2 UTF-16 units and 4 UTF-8 bytes. An app that counts units or bytes will therefore see a styled name as longer than you do. If an app says your name is too long when it looks short, remove a few letters. The inspector above shows all three counts. To see a live counter while you write, use <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a> for the 150-character bio limit, the <a href="discord-font-changer.html">Discord Font Changer</a> for display names, or the <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a> for framed titles.</p>
 
         <h2 id="limits">What a Unicode Changer Cannot Do</h2>
         <ul>
@@ -430,7 +446,6 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <div class="footer-tools-list">
                 <a href="discord-font-changer.html">Discord Font Changer</a>
                 <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
-                <a href="unicode-font-changer.html" aria-current="page">Unicode Font Changer</a>
                 <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
                 <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
             </div>
@@ -459,6 +474,9 @@ function toggleSidebar(forceClose) {
     if (willOpen) { const first = nav.querySelector('a'); if (first) first.focus(); }
     else if (nav.contains(document.activeElement)) { toggleBtn.focus(); }
 }
+document.querySelectorAll('#sideNav a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { toggleSidebar(true); });
+});
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('sideNav').classList.contains('open')) toggleSidebar(true);
 });
@@ -573,17 +591,21 @@ function fillSamples() {
 
 
 function uBlock(cp) {
-    if (cp <= 0x7F) return 'Basic Latin';
-    if (cp >= 0x180 && cp <= 0x24F) return 'Latin Extended-B';
-    if (cp >= 0x250 && cp <= 0x2AF) return 'IPA Extensions';
-    if (cp >= 0x1D00 && cp <= 0x1D7F) return 'Phonetic Extensions';
-    if (cp >= 0x2100 && cp <= 0x214F) return 'Letterlike Symbols';
-    if (cp >= 0x2460 && cp <= 0x24FF) return 'Enclosed Alphanumerics';
-    if (cp >= 0xA720 && cp <= 0xA7FF) return 'Latin Extended-D';
-    if (cp >= 0xFF00 && cp <= 0xFFEF) return 'Halfwidth and Fullwidth Forms';
-    if (cp >= 0x1D400 && cp <= 0x1D7FF) return 'Mathematical Alphanumeric Symbols';
-    if (cp >= 0x1F100 && cp <= 0x1F1FF) return 'Enclosed Alphanumeric Supplement';
-    if (cp >= 0x1F300 && cp <= 0x1FAFF) return 'Symbols and Pictographs';
+    const B = [
+        [0x0, 0x7F, 'Basic Latin'], [0x80, 0xFF, 'Latin-1 Supplement'], [0x100, 0x17F, 'Latin Extended-A'],
+        [0x180, 0x24F, 'Latin Extended-B'], [0x250, 0x2AF, 'IPA Extensions'], [0x300, 0x36F, 'Combining Diacritical Marks'],
+        [0x370, 0x3FF, 'Greek and Coptic'], [0x400, 0x4FF, 'Cyrillic'], [0x600, 0x6FF, 'Arabic'],
+        [0x1D00, 0x1D7F, 'Phonetic Extensions'], [0x2000, 0x206F, 'General Punctuation'], [0x2100, 0x214F, 'Letterlike Symbols'],
+        [0x2190, 0x21FF, 'Arrows'], [0x2200, 0x22FF, 'Mathematical Operators'], [0x2460, 0x24FF, 'Enclosed Alphanumerics'],
+        [0x2500, 0x257F, 'Box Drawing'], [0x25A0, 0x25FF, 'Geometric Shapes'], [0x2600, 0x26FF, 'Miscellaneous Symbols'],
+        [0x2700, 0x27BF, 'Dingbats'], [0x2800, 0x28FF, 'Braille Patterns'], [0x3000, 0x303F, 'CJK Symbols and Punctuation'],
+        [0xA720, 0xA7FF, 'Latin Extended-D'], [0xFE00, 0xFE0F, 'Variation Selectors'], [0xFF00, 0xFFEF, 'Halfwidth and Fullwidth Forms'],
+        [0x1D400, 0x1D7FF, 'Mathematical Alphanumeric Symbols'], [0x1F100, 0x1F1FF, 'Enclosed Alphanumeric Supplement'],
+        [0x1F300, 0x1F5FF, 'Miscellaneous Symbols and Pictographs'], [0x1F600, 0x1F64F, 'Emoticons'],
+        [0x1F680, 0x1F6FF, 'Transport and Map Symbols'], [0x1F900, 0x1F9FF, 'Supplemental Symbols and Pictographs'],
+        [0x1FA70, 0x1FAFF, 'Symbols and Pictographs Extended-A']
+    ];
+    for (let i = 0; i < B.length; i++) { if (cp >= B[i][0] && cp <= B[i][1]) return B[i][2]; }
     return 'Other';
 }
 function uHex(cp) { return 'U+' + cp.toString(16).toUpperCase().padStart(4, '0'); }
@@ -618,9 +640,15 @@ function uRenderList() {
     uRenderInspector(text);
 }
 
+function collapseSpaced(str) {
+    return str.replace(/ {3}/g, '\u0001').replace(/(\S) (?=\S)/gu, '$1').replace(/\u0001/g, ' ');
+}
+
 function uRenderInspector(text) {
     const key = $('uInspStyle').value;
-    const out = styleText(key, text);
+    const own = key === 'own';
+    $('uInspOwnWrap').hidden = !own;
+    const out = own ? $('uInspOwn').value : styleText(key, text);
     const chars = Array.from(out);
     $('uStatCp').textContent = chars.length + ' characters';
     $('uStat16').textContent = out.length + ' UTF-16 units';
@@ -638,18 +666,28 @@ function uRenderInspector(text) {
         body.appendChild(tr);
     });
     const more = chars.filter(c => c !== ' ').length - shown.length;
+    if (own && out === '') { $('uInspNote').textContent = 'Paste some text above to inspect it.'; return; }
     $('uInspNote').textContent = more > 0 ? 'Showing the first ' + shown.length + ' characters. ' + more + ' more are not listed.' : 'All characters are listed.';
 }
 
 function uDecode() {
     const src = $('uDecIn').value;
-    const plain = toPlain(src);
+    const base = toPlain(src);
+    const plain = $('uDecSpaces').checked ? collapseSpaced(base) : base;
     $('uDecOut').value = plain;
-    const changed = Array.from(src).filter((c, i) => c !== Array.from(plain)[i]).length;
+    const baseArr = Array.from(base);
+    const changed = Array.from(src).filter((c, i) => c !== baseArr[i]).length;
+    const removed = baseArr.length - Array.from(plain).length;
     const st = $('uDecStatus');
     if (src.trim() === '') { st.className = 'status'; st.textContent = 'Paste some styled text to convert it.'; }
     else if (plain === src) { st.className = 'status'; st.textContent = 'Nothing to convert: this text is already plain.'; }
-    else { st.className = 'status ok'; st.textContent = 'Converted ' + changed + ' character' + (changed === 1 ? '' : 's') + ' to plain text.'; }
+    else {
+        const msg = [];
+        if (changed > 0) msg.push('Converted ' + changed + ' character' + (changed === 1 ? '' : 's') + ' to plain text.');
+        if (removed > 0) msg.push('Removed ' + removed + ' extra space' + (removed === 1 ? '' : 's') + '.');
+        st.className = 'status ok';
+        st.textContent = msg.length ? msg.join(' ') : 'Converted to plain text.';
+    }
 }
 
 (function initUnicode() {
@@ -659,7 +697,12 @@ function uDecode() {
         o.value = s.key; o.textContent = s.title;
         sel.appendChild(o);
     });
+    const ownOpt = document.createElement('option');
+    ownOpt.value = 'own'; ownOpt.textContent = 'My own text (as typed)';
+    sel.appendChild(ownOpt);
     sel.value = 'bold';
+    $('uInspOwn').addEventListener('input', () => { const r = $('uText').value; uRenderInspector(r.trim() === '' ? 'Hello World 2026' : r); });
+    $('uDecSpaces').addEventListener('change', uDecode);
     $('uText').addEventListener('input', uRenderList);
     sel.addEventListener('change', () => { const r = $('uText').value; uRenderInspector(r.trim() === '' ? 'Hello World 2026' : r); });
     $('uDecIn').addEventListener('input', uDecode);
