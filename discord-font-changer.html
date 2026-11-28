@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#030712">
-<title>Discord Font Changer – Fancy Names &amp; Text | Font Craft</title>
+<title>Discord Font Changer Fancy Names &amp; Text | Font Craft</title>
 <meta name="description" content="Discord font changer for names, nicknames and messages. Preview fancy text, check the 32-character limit and test usernames. Free, no signup.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Waqas Tech Finds">
@@ -18,7 +18,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Discord Font Changer – Fancy Names &amp; Text">
+<meta property="og:title" content="Discord Font Changer Fancy Names &amp; Text">
 <meta property="og:description" content="Discord font changer for names, nicknames and messages. Preview fancy text, check the 32-character limit and test usernames. Free, no signup.">
 <meta property="og:url" content="https://fontcraft.me/discord-font-changer.html">
 <meta property="og:site_name" content="Font Craft">
@@ -28,7 +28,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Discord Font Changer – Fancy Names &amp; Text">
+<meta name="twitter:title" content="Discord Font Changer Fancy Names &amp; Text">
 <meta name="twitter:description" content="Discord font changer for names, nicknames and messages. Preview fancy text, check the 32-character limit and test usernames. Free, no signup.">
 <meta name="twitter:image" content="https://fontcraft.me/preview.png">
 <meta name="twitter:image:alt" content="Font Craft – Fancy Font Changer, copy and paste aesthetic fonts">
@@ -39,7 +39,7 @@
   "@type": "WebApplication",
   "name": "Discord Font Changer by Font Craft",
   "url": "https://fontcraft.me/discord-font-changer.html",
-  "description": "A free tool that converts text into styled Unicode for Discord display names, nicknames and messages, with a preview, a 32-character counter and a username rules checker.",
+  "description": "A free tool that converts text into styled Unicode for Discord display names, nicknames and messages, with a preview, a 32-character counter, a channel and role name styler and a username rules checker.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
   "browserRequirements": "Requires HTML5 and JavaScript",
@@ -140,6 +140,7 @@ body{background:var(--bg-primary);color:var(--text-main);min-height:100vh;displa
 .hero h1{font-size:2.3rem;font-weight:800;line-height:1.15;background:linear-gradient(135deg,var(--accent-blue),var(--accent-purple));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
 .hero .subtitle{color:var(--text-muted);font-size:1rem;line-height:1.6;max-width:640px;margin:0 auto}
 .byline{font-size:.82rem;color:var(--text-muted);margin-top:12px}
+.byline a{color:var(--text-muted)}
 @media (max-width:600px){.hero{padding-top:14px}.hero h1{font-size:1.75rem}.crumbs{padding-top:70px}}
 .answer-box{background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.3);border-left:4px solid var(--accent-purple);border-radius:10px;padding:16px 18px;margin:20px 0;color:var(--text-muted);font-size:.95rem;line-height:1.7}
 .answer-box strong{color:#fff}
@@ -240,6 +241,14 @@ code,.code{background:#1f2937;border:1px solid var(--border-color);padding:1px 6
 .status{font-size:.92rem;margin-top:10px;line-height:1.6;color:var(--text-muted)}
 .status.ok{color:var(--ok)}.status.bad{color:var(--bad)}
 .legend{font-size:.8rem;color:var(--text-muted);margin:8px 0 0}
+/* channel and role styler */
+.row.sel-row>div{flex:1 1 150px}
+.dc-side{background:#2b2d31;border-radius:10px;padding:12px;font-family:system-ui,"Segoe UI",Roboto,sans-serif}
+.dc-cat{font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:#949ba4;font-weight:700;margin:2px 0 6px}
+.dc-ch{display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:6px;color:#949ba4;font-size:.95rem}
+.dc-ch.sel{background:#404249;color:#fff}
+.dc-ch .ic{flex-shrink:0;min-width:1.1em;text-align:center}
+.dc-ch .nm{overflow-wrap:anywhere}
 /* sidebar + footer (same as the rest of the site) */
 .sidebar-toggle{position:fixed;top:15px;left:15px;z-index:1001;background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-main);width:44px;height:44px;border-radius:8px;cursor:pointer;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
 .sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:999;display:none}
@@ -280,28 +289,34 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
 <div class="sidebar-overlay" id="sideOverlay" onclick="toggleSidebar(true)"></div>
 <nav class="sidebar" id="sideNav" aria-label="Site navigation">
     <span class="sidebar-heading">Navigate</span>
-    <a href="./#tool">✨ Font Changer Tool</a>
+    <a href="blog.html">📖 Read the Guide</a>
     <details class="sidebar-group" open>
-        <summary>🧰 More tools</summary>
+        <summary>📌 On this page</summary>
+        <a href="#tool">Name Studio</a>
+        <a href="#channels">Channel &amp; role names</a>
+        <a href="#user-h">Username checker</a>
+        <a href="#where">Where fancy text works</a>
+        <a href="#faq">FAQs</a>
+    </details>
+    <details class="sidebar-group">
+        <summary>🧰 Font Craft tools</summary>
+        <a href="./#tool">Main Font Changer</a>
+        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
+        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
         <a href="discord-font-changer.html" aria-current="page">Discord Font Changer</a>
         <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
         <a href="unicode-font-changer.html">Unicode Font Changer</a>
-        <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
-        <a href="whatsapp-font-changer.html">WhatsApp Font Changer</a>
     </details>
-    <a href="./#about">📖 About This Tool</a>
-    <a href="./#how-to-use">🧭 How To Use</a>
-    <a href="./#styles">🔤 Font Styles</a>
-    <a href="./#platforms">📲 Instagram, TikTok &amp; More</a>
-    <a href="./#faq">❓ FAQs</a>
-    <a href="blog.html">📰 Blog: How to Use Guide</a>
+    <details class="sidebar-group">
+        <summary>📝 Bio ideas &amp; names</summary>
+        <a href="blog/instagram-bio-ideas.html">Instagram Bio Ideas</a>
+        <a href="blog/free-fire-stylish-names.html">Free Fire Stylish Names</a>
+        <a href="blog/pubg-stylish-names.html">PUBG Stylish Names</a>
+    </details>
     <span class="sidebar-heading" style="margin-top:20px;">Legal</span>
     <a href="privacy.html">🔒 Privacy Policy</a>
     <a href="terms.html">📄 Terms of Service</a>
     <a href="dmca.html">⚖️ DMCA</a>
-    <span class="sidebar-heading" style="margin-top:20px;">More From Us</span>
-    <a href="https://waqastechfinds.github.io/" target="_blank" rel="noopener">📅 The Clarity Planner</a>
-    <a href="https://waqastechfinds.blogspot.com/" target="_blank" rel="noopener">📱 Tech Finds Blog</a>
 </nav>
 
 <main class="wrap">
@@ -310,7 +325,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
     <header class="hero">
         <h1>Discord Font Changer</h1>
         <p class="subtitle">Fancy text for your display name, nickname and messages, with a live preview, the 32-character limit and a username checker.</p>
-        <p class="byline">By <strong>Waqas Tech Finds</strong> · Updated <time datetime="2026-11-10">November 10, 2026</time></p>
+        <p class="byline">By <a href="about.html"><strong>Waqas Tech Finds</strong></a> · Updated <time datetime="2026-11-28">November 28, 2026</time></p>
     </header>
 
     <div class="answer-box"><strong>Quick answer:</strong> Discord has no setting to change its font, and the app uses its own typeface. What you can change is the <strong>text you paste</strong>: display names, server nicknames, About Me, custom status and messages can all use styled Unicode text. The unique username cannot. Type your name above, press Copy and paste it into Discord.</div>
@@ -339,6 +354,32 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
         <p class="note">The preview uses Discord-like colors but is not the real app. Fonts and spacing can look slightly different on your device.</p>
     </section>
 
+    <section class="panel" id="channels" aria-labelledby="ch-h">
+        <h2 class="sec-title" id="ch-h">Discord Channel and Role Name Styler</h2>
+        <p class="note" style="margin-top:0">Server owners can style text channels, voice channels and roles. Pick a type, a frame and a font style, then copy the name into Server Settings.</p>
+        <label for="chText">Channel or role name</label>
+        <input type="text" id="chText" maxlength="60" value="announcements" autocomplete="off" spellcheck="false">
+        <div class="row sel-row">
+            <div><label for="chType">Type</label><select id="chType"><option value="text">Text channel</option><option value="voice">Voice channel</option><option value="role">Role</option></select></div>
+            <div><label for="chFrame">Frame</label><select id="chFrame"></select></div>
+            <div><label for="chStyle">Font style</label><select id="chStyle"></select></div>
+        </div>
+        <div class="badges" aria-live="polite"><span class="badge" id="chCount">0 characters</span></div>
+        <div class="out-list">
+            <div class="out-item">
+                <div class="out-main"><span class="out-label">Your name</span><span class="out-text" id="chOut"></span></div>
+                <div class="out-actions"><button type="button" class="btn-copy" id="chCopy" aria-label="Copy channel or role name">Copy</button></div>
+            </div>
+        </div>
+        <div class="pv-title">Preview (approximate)</div>
+        <div class="dc-side" aria-label="Approximate preview of a Discord channel list">
+            <div class="dc-cat" id="chPvCat">Text channels</div>
+            <div class="dc-ch"><span class="ic" aria-hidden="true">#</span><span class="nm">general</span></div>
+            <div class="dc-ch sel"><span class="ic" id="chPvIc" aria-hidden="true">#</span><span class="nm" id="chPvName">announcements</span></div>
+        </div>
+        <p class="note">Discord lowercases text channel names and replaces spaces with hyphens, so the tool does the same for that type. Voice channels and roles can keep capitals and spaces. Discord may still change some characters, so test one channel first.</p>
+    </section>
+
     <section class="panel" aria-labelledby="user-h">
         <h2 class="sec-title" id="user-h">Discord Username Checker</h2>
         <p class="note" style="margin-top:0">Your <strong>username</strong> is the unique handle and it cannot use fancy fonts. Test the characters before you try to save it.</p>
@@ -365,8 +406,8 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
                 <tr><td><strong>Server nickname</strong></td><td>Yes</td><td>Replaces your display name in that one server.</td></tr>
                 <tr><td><strong>About Me, custom status</strong></td><td>Yes</td><td>Plain text fields, so Unicode styles paste in fine.</td></tr>
                 <tr><td><strong>Messages</strong></td><td>Yes</td><td>Works anywhere, and you can combine it with Discord's own formatting.</td></tr>
-                <tr><td><strong>Server and role names</strong></td><td>Yes</td><td>Useful for headings and rank titles. Keep them readable.</td></tr>
-                <tr><td><strong>Text channel names</strong></td><td>Partly</td><td>Discord lowercases and hyphenates them, so styled letters may not stay. Test one channel first.</td></tr>
+                <tr><td><strong>Server and role names</strong></td><td>Yes</td><td>Useful for headings and rank titles. Keep them readable. For frames and symbols, try the <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>.</td></tr>
+                <tr><td><strong>Text channel names</strong></td><td>Partly</td><td>Discord lowercases and hyphenates them, so styled letters may not stay. Use the <a href="#channels">channel and role name styler</a> and test one channel first.</td></tr>
                 <tr><td><strong>Username</strong></td><td>No</td><td>Only a-z, 0-9, underscore and period. See the checker above.</td></tr>
             </tbody>
         </table></div>
@@ -402,6 +443,7 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
             <li><strong>Keep it readable.</strong> If friends cannot read your name in the member list, they will not recognize you.</li>
             <li><strong>Do not copy staff or other people.</strong> Discord's rules do not allow impersonating staff, groups or individuals, and a lookalike name can get you reported.</li>
             <li><strong>Preview on your phone.</strong> A style can look fine on a computer and show boxes on an older phone.</li>
+            <li><strong>Want plain letters back?</strong> The Decoder in the <a href="unicode-font-changer.html">Unicode Font Changer</a> turns styled text into normal text.</li>
             <li><strong>Mind accessibility.</strong> Screen readers can read styled letters as odd symbols, so keep important information in plain text.</li>
         </ul>
 
@@ -450,7 +492,6 @@ footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);p
         <details class="footer-tools">
             <summary>More tools</summary>
             <div class="footer-tools-list">
-                <a href="discord-font-changer.html" aria-current="page">Discord Font Changer</a>
                 <a href="aesthetic-title-generator.html">Aesthetic Title Generator</a>
                 <a href="unicode-font-changer.html">Unicode Font Changer</a>
                 <a href="instagram-bio-fonts.html">Instagram Bio Fonts</a>
@@ -481,6 +522,9 @@ function toggleSidebar(forceClose) {
     if (willOpen) { const first = nav.querySelector('a'); if (first) first.focus(); }
     else if (nav.contains(document.activeElement)) { toggleBtn.focus(); }
 }
+document.querySelectorAll('#sideNav a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { toggleSidebar(true); });
+});
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('sideNav').classList.contains('open')) toggleSidebar(true);
 });
@@ -655,10 +699,46 @@ function dcCheckUser() {
     else { res.className = 'status bad'; res.textContent = problems.join(' '); }
 }
 
+const CH_FRAMES = [
+    { label: 'No frame', tpl: '{n}' },
+    { label: '\uD83D\uDCE2\u30FBname', tpl: '\uD83D\uDCE2\u30FB{n}' },
+    { label: '\u256D\u30FB\uD83D\uDCE2\u30FBname', tpl: '\u256D\u30FB\uD83D\uDCE2\u30FB{n}' },
+    { label: '\u2503name', tpl: '\u2503{n}' },
+    { label: '\u3022name', tpl: '\u3022{n}' },
+    { label: '\u2726\u30FBname', tpl: '\u2726\u30FB{n}' },
+    { label: '\u30FBname', tpl: '\u30FB{n}' },
+    { label: '\u300Ename\u300F', tpl: '\u300E{n}\u300F' },
+    { label: '\u2727 name \u2727', tpl: '\u2727 {n} \u2727' }
+];
+const CH_STYLES = [['plain', 'Plain (no change)'], ['smallCaps', 'Small Caps'], ['bold', 'Bold'], ['sansBold', 'Sans Bold'], ['bubbles', 'Bubble'], ['fullwidth', 'Fullwidth'], ['mono', 'Monospace'], ['boldScript', 'Bold Script'], ['boldGothic', 'Bold Gothic']];
+(function initChannels() {
+    CH_FRAMES.forEach(f => { const o = el('option', '', f.label); $('chFrame').appendChild(o); });
+    CH_STYLES.forEach(st => { const o = el('option', '', st[1]); o.value = st[0]; $('chStyle').appendChild(o); });
+})();
+function chRender() {
+    const type = $('chType').value;
+    let base = $('chText').value.trim();
+    if (base === '') base = 'announcements';
+    if (type === 'text') base = base.toLowerCase().replace(/\s+/g, '-').replace(/^-+|-+$/g, '') || 'announcements';
+    const styled = styleText($('chStyle').value, base);
+    const out = CH_FRAMES[$('chFrame').selectedIndex].tpl.replace('{n}', () => styled);
+    $('chOut').textContent = out;
+    $('chPvName').textContent = out;
+    $('chCount').textContent = cpLen(out) + (cpLen(out) === 1 ? ' character' : ' characters');
+    $('chPvCat').textContent = type === 'text' ? 'Text channels' : (type === 'voice' ? 'Voice channels' : 'Roles');
+    const ic = $('chPvIc');
+    ic.textContent = type === 'text' ? '#' : (type === 'voice' ? '\uD83D\uDD0A' : '\u25CF');
+    ic.style.color = type === 'role' ? '#e91e63' : '';
+}
+$('chText').addEventListener('input', chRender);
+['chType', 'chFrame', 'chStyle'].forEach(id => $(id).addEventListener('change', chRender));
+$('chCopy').addEventListener('click', e => copyWithFeedback($('chOut').textContent, e.currentTarget));
+
 $('dcText').addEventListener('input', dcRender);
 $('dcUser').addEventListener('input', dcCheckUser);
 dcRender();
 dcCheckUser();
+chRender();
 fillSamples();
 
 </script>
