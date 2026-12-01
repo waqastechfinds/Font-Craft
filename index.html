@@ -190,7 +190,7 @@
         .control-group label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: bold; }
         .control-group select, .control-group input[type="range"] { background: var(--bg-primary); border: 1px solid var(--border-color); padding: 8px; border-radius: 6px; color: var(--text-main); }
 
-        .counter-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; font-size: 0.85rem; color: var(--accent-blue); font-weight: 600; }
+        .counter-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; font-size: 0.85rem; color: #93c5fd; font-weight: 600; }
         .counter-badge { background: rgba(59, 130, 246, 0.1); padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(59, 130, 246, 0.2); }
 
         textarea { width: 100%; height: 120px; background: var(--bg-primary); border: 2px solid var(--border-color); border-radius: 10px; color: var(--text-main); padding: 15px; font-size: 1.1rem; outline: none; resize: none; transition: border-color 0.3s; }
@@ -201,16 +201,15 @@
         .cat-chip { background: var(--bg-primary); border: 1px solid var(--border-color); color: var(--text-muted); padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
         .cat-chip:hover { border-color: var(--accent-purple); color: var(--text-main); }
         .cat-chip[aria-pressed="true"] { background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple)); color: #fff; border-color: transparent; }
-        .cat-chip .cat-count { opacity: 0.75; font-weight: 500; margin-left: 4px; }
+        .cat-chip .cat-count { opacity: 0.9; font-weight: 500; margin-left: 4px; }
 
-        .output-grid { margin-top: 20px; display: grid; grid-template-columns: 1fr; gap: 15px; }
+        .output-grid { margin-top: 20px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 15px; }
 
         .font-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 10px; padding: 18px; display: flex; justify-content: space-between; align-items: center; gap: 15px; transition: transform 0.2s, border-color 0.2s; }
         .font-card:hover { transform: translateY(-2px); border-color: var(--accent-purple); }
         .card-details { flex-grow: 1; overflow-x: auto; min-width: 0; }
         .card-label { font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.05em; margin-bottom: 5px; font-weight: bold; }
         .card-output { font-size: 1.25rem; white-space: pre-wrap; color: #ffffff; line-height: 1.4; overflow-wrap: anywhere; }
-        .card-note { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
 
         .btn-copy { background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple)); color: white; border: none; padding: 10px 20px; font-size: 0.9rem; font-weight: 700; border-radius: 6px; cursor: pointer; transition: opacity 0.2s; min-width: 90px; text-align: center; }
         .btn-copy:hover { opacity: 0.9; }
@@ -222,8 +221,8 @@
         .btn-more:hover { border-color: var(--accent-purple); }
 
         /* Share */
-        .share-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 20px 0; }
-        .share-btn { display: flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-main); text-decoration: none; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+        .share-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: 100%; max-width: 380px; margin: 20px auto; }
+        .share-btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-main); text-decoration: none; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
         .share-btn:hover { transform: translateY(-2px); }
         .share-whatsapp:hover { border-color: #25D366; color: #25D366; }
         .share-twitter:hover { border-color: #1DA1F2; color: #1DA1F2; }
@@ -235,7 +234,7 @@
         .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
         .footer-links a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
         .footer-links a:hover { color: var(--accent-blue); }
-        .copyright { font-size: 0.8rem; opacity: 0.7; }
+        .copyright { font-size: 0.8rem; }
         .footer-links-top { align-items: flex-start; }
         .footer-tools summary { list-style: none; cursor: pointer; color: var(--text-muted); transition: color 0.2s; display: inline-flex; align-items: center; gap: 6px; }
         .footer-tools summary::-webkit-details-marker { display: none; }
@@ -259,7 +258,7 @@
         .seo-list li { margin-bottom: 6px; }
         .seo-text a, .seo-list a, .seo-faq-a a { color: var(--accent-blue); }
 
-        .style-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 10px; margin-bottom: 20px; }
+        .style-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 15px; margin-top: 10px; margin-bottom: 20px; }
         .style-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 10px; padding: 16px; }
         .style-card h3 { font-size: 1rem; color: #ffffff; margin-bottom: 6px; }
         .style-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
@@ -267,7 +266,7 @@
         .seo-text a.btn-link { color: #ffffff; }
         .btn-link { display: inline-block; background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple)); color: #fff; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; }
 
-        .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin-bottom: 10px; }
+        .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 15px; margin-bottom: 10px; }
         .tool-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
         .tool-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
         .tool-card h3 { font-size: 1.05rem; }
@@ -371,7 +370,7 @@
     <header>
         <h1>Fancy Font Changer Copy &amp; Paste 50+ Aesthetic Fonts</h1>
         <p>Turn your text into more than 50 font styles, decorated profile titles and ready-made captions. Free, instant, and it runs right in your browser.</p>
-        <p class="byline">By <a href="about.html">Waqas Tech Finds</a> · Updated <time datetime="2026-11-30">November 30, 2026</time></p>
+        <p class="byline">By <a href="about.html">Waqas Tech Finds</a> · Updated <time datetime="2026-12-01">December 1, 2026</time></p>
     </header>
 
     <main>
@@ -445,7 +444,7 @@
             </ol>
 
             <h2 class="seo-section-title" id="top-styles">Top 8 Font Styles</h2>
-            <p class="seo-text">These eight are the styles people copy most. All of them sit in the font changer above, together with more than 40 others.</p>
+            <p class="seo-text">These eight are the best all-round styles for names, bios and captions. All of them sit in the font changer above, together with more than 40 others.</p>
             <div class="style-grid">
                 <div class="style-card">
                     <h3>Bold Text</h3>
@@ -766,60 +765,55 @@
         const M = key => (t => mapConverter(t, maps[key]));
         const framed = (left, right, fn) => (t => left + fn(t) + right);
 
-        const NOTE_TEST = 'Test first: some apps draw these characters differently.';
-        const NOTE_MARK = 'Test first: some apps stack the line marks oddly.';
-        const NOTE_SQUARE = 'Some apps draw squared letters a little differently.';
-
-        // Order matters: the first 15 are the ones shown before "See more".
+        // Order matters: the first 15 are the best styles, shown before "See more".
         const STYLE_LIST = [
-            { key: 'bold',           title: 'Bold',                cat: 'clean',  fn: M('bold') },
-            { key: 'sansBold',       title: 'Sans Bold',           cat: 'clean',  fn: M('sansBold') },
-            { key: 'smallCaps',      title: 'Small Caps',          cat: 'clean',  fn: M('smallCaps') },
             { key: 'boldScript',     title: 'Bold Script',         cat: 'script', fn: M('boldScript') },
-            { key: 'script',         title: 'Script',              cat: 'script', fn: M('script') },
-            { key: 'boldItalic',     title: 'Bold Italic',         cat: 'script', fn: M('boldItalic') },
-            { key: 'italic',         title: 'Italic',              cat: 'script', fn: M('italic') },
+            { key: 'bold',           title: 'Bold',                cat: 'clean',  fn: M('bold') },
             { key: 'boldGothic',     title: 'Bold Gothic',         cat: 'gothic', fn: M('boldGothic') },
-            { key: 'gothic',         title: 'Gothic',              cat: 'gothic', fn: M('gothic') },
             { key: 'bubbles',        title: 'Bubble',              cat: 'cute',   fn: M('bubbles') },
+            { key: 'smallCaps',      title: 'Small Caps',          cat: 'clean',  fn: M('smallCaps') },
+            { key: 'boldItalic',     title: 'Bold Italic',         cat: 'script', fn: M('boldItalic') },
+            { key: 'script',         title: 'Script',              cat: 'script', fn: M('script') },
             { key: 'doubleStruck',   title: 'Double-Struck',       cat: 'clean',  fn: M('doubleStruck') },
+            { key: 'sansBold',       title: 'Sans Bold',           cat: 'clean',  fn: M('sansBold') },
+            { key: 'blackBubbles',   title: 'Black Bubble',        cat: 'cute',   fn: M('blackBubbles') },
+            { key: 'royalScript',    title: 'Royal Script',        cat: 'script', fn: framed('\u265B ', ' \u265B', M('boldScript')) },
             { key: 'mono',           title: 'Monospace',           cat: 'clean',  fn: M('mono') },
             { key: 'fullwidth',      title: 'Fullwidth',           cat: 'retro',  fn: M('fullwidth') },
-            { key: 'vaporwave',      title: 'Vaporwave Spacing',   cat: 'retro',  fn: spaced },
-            { key: 'underline',      title: 'Underline',           cat: 'decor',  fn: t => combine(t, '\u0332'), note: NOTE_MARK },
+            { key: 'underline',      title: 'Underline',           cat: 'decor',  fn: t => combine(t, '\u0332') },
+            { key: 'strike',         title: 'Strikethrough',       cat: 'decor',  fn: t => combine(t, '\u0336') },
 
             // Bold & Clean
             { key: 'sans',           title: 'Sans Serif',          cat: 'clean',  fn: M('sans') },
             { key: 'boldBrackets',   title: 'Bold Brackets',       cat: 'clean',  fn: framed('\u300E ', ' \u300F', M('sansBold')) },
 
             // Script & Elegant
+            { key: 'italic',         title: 'Italic',              cat: 'script', fn: M('italic') },
             { key: 'sansItalic',     title: 'Sans Italic',         cat: 'script', fn: M('sansItalic') },
             { key: 'sansBoldItalic', title: 'Sans Bold Italic',    cat: 'script', fn: M('sansBoldItalic') },
-            { key: 'royalScript',    title: 'Royal Script',        cat: 'script', fn: framed('\u265B ', ' \u265B', M('boldScript')) },
 
             // Gothic & Dark
+            { key: 'gothic',         title: 'Gothic',              cat: 'gothic', fn: M('gothic') },
             { key: 'gothicBrackets', title: 'Gothic Brackets',     cat: 'gothic', fn: framed('\u300E ', ' \u300F', M('gothic')) },
             { key: 'darkCross',      title: 'Dark Cross',          cat: 'gothic', fn: framed('\u271E ', ' \u271E', M('boldGothic')) },
-            { key: 'gothicWings',    title: 'Gothic Wings',        cat: 'gothic', fn: framed('\uA9C1 ', ' \uA9C2', M('boldGothic')), note: NOTE_TEST },
-            { key: 'gothicFire',     title: 'Gothic Flame',        cat: 'gothic', fn: framed('\u0F3A ', ' \u0F3B', M('boldGothic')), note: NOTE_TEST },
+            { key: 'gothicWings',    title: 'Gothic Wings',        cat: 'gothic', fn: framed('\uA9C1 ', ' \uA9C2', M('boldGothic')) },
+            { key: 'gothicFire',     title: 'Gothic Flame',        cat: 'gothic', fn: framed('\u0F3A ', ' \u0F3B', M('boldGothic')) },
 
             // Cute & Bubble
-            { key: 'blackBubbles',   title: 'Black Bubble',        cat: 'cute',   fn: M('blackBubbles'), note: NOTE_TEST },
-            { key: 'squares',        title: 'Squares',             cat: 'cute',   fn: M('squares'), note: NOTE_SQUARE },
-            { key: 'parenthesized',  title: 'Parenthesized',       cat: 'cute',   fn: M('parenthesized'), note: NOTE_TEST },
+            { key: 'squares',        title: 'Squares',             cat: 'cute',   fn: M('squares') },
+            { key: 'parenthesized',  title: 'Parenthesized',       cat: 'cute',   fn: M('parenthesized') },
             { key: 'bubbleHearts',   title: 'Bubble Hearts',       cat: 'cute',   fn: framed('\u2661 ', ' \u2661', M('bubbles')) },
             { key: 'flowerScript',   title: 'Flower Script',       cat: 'cute',   fn: framed('\u273F ', ' \u273F', M('boldScript')) },
             { key: 'heartSmallCaps', title: 'Heart Small Caps',    cat: 'cute',   fn: framed('\u2661 ', ' \u2661', M('smallCaps')) },
             { key: 'sparkleItalic',  title: 'Sparkle Italic',      cat: 'cute',   fn: framed('\u2727 ', ' \u2727', M('italic')) },
 
             // Decorated
-            { key: 'doubleUnderline',title: 'Double Underline',    cat: 'decor',  fn: t => combine(t, '\u0333'), note: NOTE_MARK },
-            { key: 'strike',         title: 'Strikethrough',       cat: 'decor',  fn: t => combine(t, '\u0336'), note: NOTE_MARK },
-            { key: 'slash',          title: 'Slash Through',       cat: 'decor',  fn: t => combine(t, '\u0338'), note: NOTE_MARK },
-            { key: 'overline',       title: 'Overline',            cat: 'decor',  fn: t => combine(t, '\u0305'), note: NOTE_MARK },
-            { key: 'wavyStrike',     title: 'Wavy Strike',         cat: 'decor',  fn: t => combine(t, '\u0334'), note: NOTE_MARK },
-            { key: 'dotBelow',       title: 'Dot Below',           cat: 'decor',  fn: t => combine(t, '\u0323'), note: NOTE_MARK },
-            { key: 'boldUnderline',  title: 'Bold Underline',      cat: 'decor',  fn: t => combine(mapConverter(t, maps.bold), '\u0332'), note: NOTE_MARK },
+            { key: 'doubleUnderline',title: 'Double Underline',    cat: 'decor',  fn: t => combine(t, '\u0333') },
+            { key: 'slash',          title: 'Slash Through',       cat: 'decor',  fn: t => combine(t, '\u0338') },
+            { key: 'overline',       title: 'Overline',            cat: 'decor',  fn: t => combine(t, '\u0305') },
+            { key: 'wavyStrike',     title: 'Wavy Strike',         cat: 'decor',  fn: t => combine(t, '\u0334') },
+            { key: 'dotBelow',       title: 'Dot Below',           cat: 'decor',  fn: t => combine(t, '\u0323') },
+            { key: 'boldUnderline',  title: 'Bold Underline',      cat: 'decor',  fn: t => combine(mapConverter(t, maps.bold), '\u0332') },
             { key: 'dotSpaced',      title: 'Dot Spaced',          cat: 'decor',  fn: t => separate(t, '\u00B7') },
             { key: 'starSpaced',     title: 'Star Spaced',         cat: 'decor',  fn: t => separate(t, '\u2726') },
             { key: 'heartSpaced',    title: 'Heart Spaced',        cat: 'decor',  fn: t => separate(t, '\u2661') },
@@ -829,12 +823,13 @@
             { key: 'boldSparkle',    title: 'Bold Sparkle',        cat: 'decor',  fn: framed('\u2726 ', ' \u2726', M('bold')) },
 
             // Retro & Special
+            { key: 'vaporwave',      title: 'Vaporwave Spacing',   cat: 'retro',  fn: spaced },
             { key: 'retroBrackets',  title: 'Retro Brackets',      cat: 'retro',  fn: framed('\u3010', '\u3011', M('fullwidth')) },
             { key: 'vaporFrame',     title: 'Vapor Frame',         cat: 'retro',  fn: framed('\u2593\u2592\u2591 ', ' \u2591\u2592\u2593', spaced) },
             { key: 'spacedBold',     title: 'Spaced Bold',         cat: 'retro',  fn: t => spaced(mapConverter(t, maps.bold)) },
             { key: 'spacedSmallCaps',title: 'Spaced Small Caps',   cat: 'retro',  fn: t => spaced(mapConverter(t, maps.smallCaps)) },
-            { key: 'upsideDown',     title: 'Upside Down',         cat: 'retro',  fn: t => Array.from(mapConverter(t, maps.flipped)).reverse().join(''), note: NOTE_TEST },
-            { key: 'superscript',    title: 'Superscript',         cat: 'retro',  fn: M('superscript'), note: NOTE_TEST },
+            { key: 'upsideDown',     title: 'Upside Down',         cat: 'retro',  fn: t => Array.from(mapConverter(t, maps.flipped)).reverse().join('') },
+            { key: 'superscript',    title: 'Superscript',         cat: 'retro',  fn: M('superscript') },
             { key: 'reverse',        title: 'Reverse Text',        cat: 'retro',  fn: t => Array.from(t).reverse().join('') }
         ];
 
@@ -1031,14 +1026,14 @@
             if (currentMode === 'fonts') {
                 return STYLE_LIST
                     .filter(s => activeCat === 'all' || s.cat === activeCat)
-                    .map(s => ({ title: s.title, text: s.fn(rawText), note: s.note || '' }));
+                    .map(s => ({ title: s.title, text: s.fn(rawText) }));
             }
             const oneLine = rawText.replace(/\s+/g, ' ').trim();
             if (currentMode === 'titles') {
-                return TITLE_LIST.map(s => ({ title: s.title, text: s.fn(oneLine), note: '' }));
+                return TITLE_LIST.map(s => ({ title: s.title, text: s.fn(oneLine) }));
             }
             const words = oneLine.split(' ');
-            return DESC_LIST.map(s => ({ title: s.title, text: s.fn(oneLine, words), note: '' }));
+            return DESC_LIST.map(s => ({ title: s.title, text: s.fn(oneLine, words) }));
         }
 
         function renderOutputs() {
@@ -1082,13 +1077,6 @@
 
                 details.appendChild(label);
                 details.appendChild(out);
-
-                if (variant.note) {
-                    const note = document.createElement('div');
-                    note.className = 'card-note';
-                    note.textContent = variant.note;
-                    details.appendChild(note);
-                }
 
                 const btn = document.createElement('button');
                 btn.type = 'button';
