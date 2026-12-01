@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#030712">
-    <title>Contact Font Craft – Waqas Tech Finds</title>
+    <title>Contact Us | Font Craft</title>
     <meta name="description" content="Contact Waqas Tech Finds about Font Craft, feedback, suggestions, copyright concerns or partnership opportunities.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://fontcraft.me/contact.html">
@@ -18,12 +18,12 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Font Craft">
-    <meta property="og:title" content="Contact Font Craft – Waqas Tech Finds">
+    <meta property="og:title" content="Contact Us | Font Craft">
     <meta property="og:description" content="Contact Waqas Tech Finds about Font Craft, feedback, suggestions, copyright concerns or partnership opportunities.">
     <meta property="og:url" content="https://fontcraft.me/contact.html">
     <meta property="og:image" content="https://fontcraft.me/preview.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Contact Font Craft – Waqas Tech Finds">
+    <meta name="twitter:title" content="Contact Us | Font Craft">
     <meta name="twitter:description" content="Contact Waqas Tech Finds about Font Craft, feedback, suggestions, copyright concerns or partnership opportunities.">
     <meta name="twitter:image" content="https://fontcraft.me/preview.png">
     <style>
@@ -66,7 +66,7 @@
         .footer-tools-list { display:flex; flex-direction:column; gap:8px; margin-top:10px; }
         .footer-tools-list a { color:var(--text-muted); text-decoration:none; }
         .footer-tools-list a:hover { color:var(--accent-blue); }
-        .copyright { font-size:.8rem; opacity:.7; }
+        .copyright { font-size:.8rem; }
         @media (max-width:600px) { header { padding-top:35px; } .contact-card { padding:22px; } .contact-methods { grid-template-columns:1fr; } }
     </style>
     <script type="application/ld+json">
@@ -84,7 +84,7 @@
         <p>Have feedback, a suggestion or a question about Font Craft? We would love to hear from you.</p>
     </header>
     <main id="main-content">
-        <a class="back-link" href="index.html" aria-label="Back to Font Craft home">← Back to Home</a>
+        <a class="back-link" href="/" aria-label="Back to Font Craft home">← Back to Home</a>
         <section class="contact-card">
             <h2>Get in touch</h2>
             <p>Font Craft is created and maintained by Waqas Tech Finds. For questions, feedback, corrections or business inquiries, please contact us by email.</p>
@@ -98,14 +98,15 @@
             <ul>
                 <li>Suggestions for new font styles and tools</li>
                 <li>Website feedback or technical issues</li>
-                <li>Copyright or DMCA notices (please start your message with "DMCA Notice" or "DMCA Counter-Notice")</li>
+                <li>Copyright or DMCA notices (please use "DMCA Notice" or "DMCA Counter-Notice" as the subject)</li>
+                <li>Privacy or data requests</li>
                 <li>Partnership and business opportunities</li>
             </ul>
         </section>
         <section class="contact-card">
             <h2>Before sending a message</h2>
             <p>Please include the relevant page URL and a clear description of your question or concern. This helps us understand the issue and respond more efficiently.</p>
-            <p style="margin-top:12px;">You can also return to the <a href="about.html">About page</a> or use the tools from the <a href="index.html">Font Craft homepage</a>.</p>
+            <p style="margin-top:12px;">You can also return to the <a href="about.html">About page</a> or use the tools from the <a href="/">Font Craft homepage</a>.</p>
         </section>
     </main>
     <footer>
@@ -120,7 +121,7 @@
             if (!btn) return;
             var email = 'waqastechfinds@gmail.com';
             function done(ok) {
-                btn.textContent = ok ? 'Copied!' : 'Press Ctrl+C to copy';
+                btn.textContent = ok ? 'Copied!' : 'Copy failed, please select the email above';
                 setTimeout(function () { btn.textContent = 'Copy email'; }, 2000);
             }
             function legacy() {
